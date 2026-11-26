@@ -17,6 +17,7 @@ Rules (fixed in advance):
       (different name and different browser id), by finishing time, are
       labeller h1 and h2. Further results are reported for agreement only.
     - Agreed label: h1 and h2 chose the same label; otherwise empty.
+    - Runs in EXCLUDED_RUNS are not counted (amendment of 2026-11-26: answered too fast).
 
 Outputs:
     reports/{egoextra,wtag}_hand_labels_human.csv   ids, the AI label, h1, h2, agreed (no names)
@@ -42,6 +43,10 @@ ONSETS = {"egoextra": [("expert_unasked", "expert, unasked long turn"), ("traine
           "wtag": [("onset", "instructor, routine instruction"), ("user_question", "user, question")]}
 SETS = ["ai", "h1", "h2", "agreed"]
 CLASSES = [("S", "S (screw, unscrew, insert)"), ("SB", "S or B (any precise work)")]
+# Results not counted, decided before any agreement was computed (amendment of 2026-11-26 in
+# study/label/ANALYSIS_PLAN.md): 70 moments answered in 42 s and 33 s, so the pictures were not looked at.
+EXCLUDED_RUNS = {"0s3f122y3l": "egoextra-5, 70 answers in 42 s",
+                 "1q4h3v0q68": "egoextra-6, 70 answers in 33 s"}
 
 
 def read_results(folder: Path) -> list[dict]:
@@ -109,6 +114,9 @@ def main() -> None:
             done = []
             for r in results:
                 if r["ds"] != ds or r["batch"] != b:
+                    continue
+                if r["run"] in EXCLUDED_RUNS:
+                    print(f"  not counted: {name} run {r['run']} ({EXCLUDED_RUNS[r['run']]})")
                     continue
                 ans = {str(x["n"]): x.get("l") for x in r["answers"]}
                 if all(ans.get(n) in ("S", "B", "F") for n in key):

@@ -48,3 +48,13 @@ set; the paper reports how well they agree with the humans.
 - Ego-EXTRA is reported for both scenarios together and for furniture
   assembly alone (as in the paper); WTaG as a whole.
 - The paper replaces its AI-label numbers with these, whatever they show.
+
+## Amendments
+
+- **2026-11-26** (before any agreement or onset number was computed; only
+  the finishing times had been seen): two results of one labeller are
+  not counted, egoextra-5 (70 moments in 42 s) and egoextra-6 (70 moments
+  in 33 s). At under half a second per moment the four pictures cannot
+  have been looked at. The two batches are given to other people. The
+  runs are listed in `EXCLUDED_RUNS` in `scripts/relabel_analyze.py`, and
+  the paper reports the exclusion.
