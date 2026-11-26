@@ -58,3 +58,7 @@ set; the paper reports how well they agree with the humans.
   have been looked at. The two batches are given to other people. The
   runs are listed in `EXCLUDED_RUNS` in `scripts/relabel_analyze.py`, and
   the paper reports the exclusion.
+- **2026-11-26, later the same day** (still before any agreement was
+  computed): the same labeller's third result, egoextra-4 (70 moments in
+  2.6 min), is not counted either. It was done straight before the two
+  results above, so it is not trusted. The batch goes to another person.

@@ -45,7 +45,8 @@ SETS = ["ai", "h1", "h2", "agreed"]
 CLASSES = [("S", "S (screw, unscrew, insert)"), ("SB", "S or B (any precise work)")]
 # Results not counted, decided before any agreement was computed (amendment of 2026-11-26 in
 # study/label/ANALYSIS_PLAN.md): 70 moments answered in 42 s and 33 s, so the pictures were not looked at.
-EXCLUDED_RUNS = {"0s3f122y3l": "egoextra-5, 70 answers in 42 s",
+EXCLUDED_RUNS = {"0v6b6u4u0n": "egoextra-4, same labeller, 70 answers in 2.6 min",
+                 "0s3f122y3l": "egoextra-5, 70 answers in 42 s",
                  "1q4h3v0q68": "egoextra-6, 70 answers in 33 s"}
 
 
