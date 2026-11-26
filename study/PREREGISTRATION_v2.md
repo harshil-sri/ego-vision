@@ -106,4 +106,7 @@ show that urgency has no effect, only that a large one was not found.
 
 ## Amendments
 
-(None yet. Dates of the first invitation and of closing go here.)
+- **2026-11-26:** first invitations sent (reported by the author). Collection
+  closes at 60 raters or at the end of 2026-12-10, whichever comes first;
+  if fewer than 40 raters have finished by then, it is extended once to the
+  end of 2026-12-17. The date of closing is added here when it happens.
