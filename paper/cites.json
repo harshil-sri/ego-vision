@@ -1,7 +1,7 @@
 {
   "(ProAssist; Pro²Assist; TRAFA; EgoVoice; EgoServe)": "@[zhang2025proassist,xu2026proassist,mokhtar2026trafa,kim2026egovoice,gong2026vinci2]",
   "(Adamczyk and Bailey 2004; Iqbal and Bailey 2008)": "@[adamczyk2004if,iqbal2008effects]",
-  "(Kolbeinsson et al. 2017)": "@[kolbeinsson2017coordinating]",
+  "(Kolbeinsson et al. 2017)": "@[kolbeinsson2017missing]",
   "ProAssist (arXiv 2506.05904)": "ProAssist@[zhang2025proassist]",
   "Pro²Assist (2605.04227)": "Pro²Assist@[xu2026proassist]",
   "TRAFA (2605.24526)": "TRAFA@[mokhtar2026trafa]",
@@ -12,7 +12,7 @@
   "ProMemAssist (2507.21378)": "ProMemAssist@[pu2025promemassist]",
   "Sensible Agent (2509.09255)": "Sensible Agent@[lee2025sensible]",
   "EgoIntrospect (2605.17262)": "EgoIntrospect@[wang2026egointrospect]",
-  "Kolbeinsson et al. (2017)": "@t[kolbeinsson2017coordinating]",
+  "Kolbeinsson et al. (2017)": "@t[kolbeinsson2017missing]",
   "Edwards et al. (2021, arXiv 2106.02077)": "@t[edwards2021eliciting]",
   "When2Talk (2609.12503)": "When2Talk@[hamid2026when2talk]",
   "**HoloAssist.** We use": "**HoloAssist**@[wang2023holoassist]**.** We use",

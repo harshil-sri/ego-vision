@@ -537,3 +537,25 @@ locally as `last_305.pt`). Tests: 128 passed.
     transcript captions. Shareable video: `runs/demo/demo_timeline.mp4`
     (`scripts.demo_video`, not in git).
 Tests: 135 passed.
+
+## 2026-12-09 — wrap-up: rating study closed, human labels in, draft 2
+
+- Rating round 2 closed early at 17 results (deviation recorded in
+  `study/PREREGISTRATION_v2.md`); 16 used; no pre-registered test
+  supported (`reports/rating_study2.md`, `reports/rating_sensitivity.md`).
+  The rating page shows "study closed".
+- Labels: one speed rule (median under 1 s per moment) excludes 4 results;
+  7 of 12 batches have two labellers. 6 results are still missing
+  (egoextra-4, -5, -6, wtag-1, and wtag-2 twice), due 2026-12-14.
+- Paper: draft 2 (title, abstract, sections 6, 7, 9, 10, statements),
+  LaTeX build (`python -m scripts.paper_to_latex`), checked bibliography.
+- **When the last labels arrive (by 2026-12-14):**
+  1. Export the "labels" tab of the responses sheet to
+     `runs/label_check/relabel/answers/` (xlsx export works; save as csv).
+  2. `python -m scripts.relabel_analyze`
+  3. Update every human-label number in the abstract and sections 6.1 to
+     6.5 from `reports/relabel_human.json` (counts of batches, kappas,
+     ratios, the 3-of-45 expert counts).
+  4. `python -m scripts.make_release`, `python -m scripts.paper_figures`,
+     `python -m scripts.paper_to_latex` (it warns if a citation text moved).
+  5. Take the labelling pages (`study/label/`) offline.

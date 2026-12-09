@@ -492,7 +492,8 @@ draft. Label S, observed over chance:
 
 All four label sets point the same way: speech starts less often during
 screw and insert actions. For expert turns the agreed ratio is the
-smallest, 0.29, and its interval excludes 1. For all speech together, the
+smallest, 0.29, but it rests on few moments: 3 of 45 expert onsets
+against 10 of 44 random seconds. For all speech together, the
 interval of the agreed ratio includes 1, because only half of the moments
 have two labels at this version. The direction is the same as on
 HoloAssist (0.34); the size is not yet certain.
@@ -671,18 +672,8 @@ wrong action, so nobody knows whether the performer would have fixed it.
   The released outputs also cover WTaG, but our WTaG labels exist only
   at sampled moments, so the test of section 4.1 cannot be applied
   there without new labels.
-- **Related papers read.** Edwards 2021 and When2Talk were read in full
-  on 2026-11-19; Sensible Agent and EgoIntrospect on 2026-11-21.
-  Kolbeinsson 2017 is not open access; section 2 now follows its full
-  abstract (fine against coarse breakpoints), not the paper body.
-  Done 2026-11-19: all 12 arXiv numbers in section 2 match the cited
-  titles in arXiv's own records (EgoServe is the benchmark of the Vinci2
-  paper, now cited that way). WTaG licence: the GitHub repository
-  (sled-group/Watch-Talk-and-Guide) is MIT; the video-only download that
-  we used has no separate data licence stated; only the audio-video
-  version needs a signed agreement. Plan: release only our labels
-  (recording, time, label), no frames. The WTaG contact was asked on
-  2026-11-21; no reply by 2026-12-09.
+- **Related work** was found by keyword search, not by a systematic
+  review.
 
 ## 10. Conclusion
 
@@ -701,11 +692,13 @@ stands. Whether an assistant should follow it is not shown by our data.
 
 ## Statements
 
-**Ethics.** The rating study and the labelling were anonymous online
-tasks for volunteers, done without payment. The first page of the rating
-study explained the task, asked raters to confirm that they were 18 or
-older and asked for consent; no name, email or phone number was asked,
-and answers were stored under a random id. Labellers were friends of the
+**Ethics.** The rating study and the labelling were online tasks for
+volunteers, done without payment. In the second round of the rating
+study, the first page explained the task, asked raters to confirm that
+they were 18 or older and asked for consent. The pilot had no such
+screen: its 14 raters took part after an invitation from the author. In
+both rounds no name, email or phone number was asked, and answers were
+stored under a random id. Labellers were friends of the
 author who agreed to take part; they gave a name only if they wanted to
 be thanked, and names are not part of the released data. The studies
 were not reviewed by an ethics committee. The videos come from public
@@ -721,7 +714,10 @@ content. Every number is produced by a script in the released code.
 
 **Data and code.** The human labels (recording, time, label; no frames)
 are in `release/`; the code, the anonymous ratings and the reports are in
-the same public repository (https://github.com/harshil-sri/ego-vision). HoloAssist, Ego-EXTRA and WTaG must be obtained from their
+the same public repository (https://github.com/harshil-sri/ego-vision).
+The WTaG code repository is MIT-licensed, and the video-only download we
+used states no separate data licence, so for WTaG, as for the other
+datasets, we release only our labels. HoloAssist, Ego-EXTRA and WTaG must be obtained from their
 authors.
 
 **Pre-registration.** `study/PREREGISTRATION.md` (pilot),

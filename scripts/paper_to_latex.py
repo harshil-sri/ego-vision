@@ -208,7 +208,12 @@ def main() -> None:
         shutil.copy(f, OUT / "figures" / f.name)
     if Path("paper/references.bib").exists():
         shutil.copy("paper/references.bib", OUT / "references.bib")
-    tex = convert(SRC.read_text(encoding="utf-8"), cites)
+    md = SRC.read_text(encoding="utf-8")
+    flat = re.sub(r"\s+", " ", md)
+    for lit in cites:  # an edited sentence would otherwise lose its citation without a sign
+        if lit not in flat:
+            print(f"WARNING: citation text not found in the draft: {lit!r}")
+    tex = convert(md, cites)
     (OUT / "paper.tex").write_text(tex, encoding="utf-8")
     print(f"wrote {OUT / 'paper.tex'} ({len(cites)} citation patterns)")
     if not a.no_pdf:
