@@ -1,9 +1,10 @@
-# Instructors stay quiet during screw and insert actions. Observers do not reward an assistant that does the same.
+# Instructors stay quiet during screw and insert actions, but observers did not prefer an assistant that waits
 
-Draft 1, 2026-11-13. Author: Harshil. Status: first full draft, written
-from the reports in `reports/`. Every number below comes from a script in
-`scripts/`; the report file is named next to each result. Section 9 lists
-what must be checked before submission.
+Draft 2, 2026-12-09. Author: Harshil. Status: second draft for the
+preprint. Section 6 uses the two-person human labels; at this version 7
+of the 12 label batches have two labellers, and the last 5 are being
+labelled. Every number comes from a script in `scripts/`; the report file
+is named next to each result.
 
 ## Abstract
 
@@ -31,24 +32,29 @@ outputs (0.61 times chance), less strongly than the instructors of the
 same videos (0.49), and it speaks least while the hands are idle, where
 the instructors speak most.
 
-Outside HoloAssist the picture is mixed, and we report all of it. In
-cooking video (WTaG) a blind labelled sample shows no clear avoidance of
-precise hand work by the instructor (0.81, interval 0.59 to 1.08),
-while the user's own questions do avoid it (0.66, interval 0.46 to
-0.92). In furniture assembly
-(Ego-EXTRA) a blind labelled sample shows the effect at a smaller size
-(0.59, interval 0.40 to 0.86), with one labeller, two batches that
-differ, and only fair agreement with a human checker (kappa 0.37 for
-screw or insert).
+Outside HoloAssist, volunteers labelled blind samples of two other
+datasets, two people per moment. They agree moderately with each other
+(Cohen's kappa 0.49 to 0.50 for three labels), and about as well as the
+AI assistant that made our first labels agrees with each of them. In
+furniture assembly (Ego-EXTRA), expert speech starts less often during
+screw and insert actions with every label set (0.29 to 0.60 times
+chance), but with the moments on which both people agree, the ratio for
+expert and trainee speech together, 0.54, has an interval that includes
+chance (0.23 to 1.17). In cooking (WTaG), neither the instructor nor the
+user clearly avoids precise hand work (0.76 and 0.75, intervals
+include 1).
 
 Last, we test whether the observation gives a rule for an assistant. In a
-pre-registered rating study, 14 observers rated the same message spoken
-during the action or held until the hands were free. They did not rate
-the held routine message higher (difference -0.24 on a 5-point scale,
-interval -0.60 to +0.14). They rated a held warning clearly lower
-(-0.82, interval -1.14 to -0.46). We therefore report a description of
-human instructors and a negative result for the rule. We do not claim
-that an assistant should wait.
+pre-registered rating study, observers rated the same message spoken
+during the action or held until the hands were free. Collection closed
+early at 16 usable raters (target 40). No pre-registered test was
+supported: holding changed the rating by -0.11 points on a 5-point scale
+for routine messages (interval -0.54 to +0.28) and by 0.00 for warnings
+(-0.42 to +0.42). The clear penalty for a held warning in a 14-rater
+pilot (-0.82) was not seen again. With this sample only differences of
+about 0.6 points could be detected. We report a description of human
+instructors and no evidence for the rule. We do not claim that an
+assistant should wait.
 
 ## 1. Introduction
 
@@ -80,10 +86,11 @@ right to speak. We ask three questions.
    free, do people who watch find its timing better?
 
 The answers are: yes for a narrow set of actions (screw, unscrew,
-insert); yes on the dataset where the model was trained, and no outside
-it; and no. We give the three answers the same weight. The third answer
-was fixed in a pre-registration before any rating was read, and it went
-against our prediction.
+insert) on HoloAssist, with weaker or no evidence on two other datasets;
+yes on the dataset where the model was trained, and no outside it; and
+no evidence for the rule, in a study that could only detect large
+differences. We give the three answers the same weight. The third answer
+was fixed in a pre-registration before any rating was read.
 
 **Contributions.**
 
@@ -93,16 +100,16 @@ against our prediction.
   of a held instruction after the action ends, and what follows in the
   cases where the instructor speaks during the action (section 4).
 - Evidence that the effect is specific to screw, unscrew and insert
-  actions, and tests of the same question on two other datasets with
-  blind labels: no clear instructor effect in cooking, a weaker one in
-  furniture assembly, and a performer-side effect in both (sections
-  4.4 and 6).
+  actions, and tests of the same question on two other datasets, with
+  blind labels from two people per moment: the same direction but no
+  certain effect in furniture assembly, and no clear effect in cooking
+  (sections 4.3 and 6).
 - A hand-state classifier on frozen video features that carries more
   timing information than the human hand labels on HoloAssist, and that
   does not transfer to the other two datasets (section 5).
-- A pre-registered rating study that does not support the hold rule for
-  routine messages and does support "a warning must not wait"
-  (section 7).
+- A pre-registered rating study with a pilot. Neither supports a hold
+  rule for routine messages, and the pilot's penalty for a held warning
+  was not seen again (section 7).
 - A separate evaluation of when an assistant should stay silent on a
   mistake (section 8).
 - A timing audit that compares the speech starts of any assistant on
@@ -417,101 +424,114 @@ on. Bars: 95% intervals over videos.*
 
 ### 6.1 Protocol
 
-For each moment a sheet shows four frames, 0.5 s apart, from the 2 s that
-end at the moment. Speech onsets and random seconds of the same
-recordings are shuffled together. The labeller does not know which is
-which; the key is stored apart. Three labels: **S** (screw, unscrew or
+Ego-EXTRA and WTaG have no hand-action labels, so we labelled samples.
+The sample is the same as in our first draft: 420 Ego-EXTRA moments and
+417 WTaG moments, each a speech onset or a random second of the same
+recordings. For each moment a page shows four frames, 0.5 s apart, from
+the 2 s that end at the moment. Three labels: **S** (screw, unscrew or
 insert in progress), **B** (other precise work in progress, for example
 pouring, spreading, hammering, fitting a tyre), **F** (everything else).
 The ratio is the share of a label at onsets over its share at random
 seconds, with a bootstrap interval.
 
-**Limit that applies to all of section 6:** the labeller was the AI
-assistant used in this project, in one pass. A human check of 60 moments
-per dataset is in progress; the first result (furniture, one checker) is
-in section 6.4 and shows only fair agreement.
+The first labels were made by the AI assistant used in this project, in
+one pass. They are now replaced by human labels, and the AI labels are
+used only for comparison. The plan for the human labels was committed
+before any human label was collected (`study/label/ANALYSIS_PLAN.md`).
+Each dataset is split at random into 6 batches of about 70 moments. Two
+volunteers, who do not know the hypothesis, label each batch alone. The
+page shows no first label, no kind of moment and no recording name, and
+the moments appear in random order. Before the batch, a guide shows two
+examples per label and 6 practice moments with feedback, taken from other
+seconds of the same recordings. The primary result is the set of moments
+on which both people chose the same label (agreed). A conclusion needs
+the same direction with each labeller alone (h1, h2).
 
-### 6.2 Cooking (WTaG): no clear instructor effect, a user effect
+Seven volunteers gave 18 results that count. A rule applied to every
+result excludes four more: a result does not count if its median time
+per moment is under 1 s, because the four pictures cannot be looked at
+that fast (medians of the excluded results: 0.23 to 0.98 s; next fastest
+counted result: 1.36 s). The rule was fixed before any agreement was
+computed. At this version, 3 of 6 Ego-EXTRA batches (210 moments) and 4
+of 6 WTaG batches (277 moments) have two labellers. Every Ego-EXTRA
+moment and 347 WTaG moments have at least one
+(`reports/relabel_human.md`).
 
-417 moments (`reports/wtag_label_check.md`).
+### 6.2 How well do two people agree?
 
-| Onsets | Hands | At onsets | At random seconds | Ratio |
+| Dataset | Labels | Two people (h1 against h2) | AI against h1 | AI against h2 |
 |---|---|---|---|---|
-| Instructor, routine instruction | S or B | 34% | 42% | 0.81 (0.59 to 1.08) |
-| User, question | S or B | 28% | 42% | 0.66 (0.46 to 0.92) |
-| Instructor, routine instruction | S | 8% | 8% | 0.89 (0.34 to 1.98) |
-| User, question | S | 6% | 8% | 0.70 (0.21 to 1.50) |
+| Ego-EXTRA | S, B, F | 0.50 (0.39 to 0.61) | 0.46 (0.39 to 0.54) | 0.47 (0.37 to 0.57) |
+| Ego-EXTRA | S against the rest | 0.62 (0.46 to 0.76) | | |
+| WTaG | S, B, F | 0.49 (0.40 to 0.58) | 0.43 (0.34 to 0.51) | 0.55 (0.46 to 0.64) |
+| WTaG | S against the rest | 0.47 (0.32 to 0.60) | | |
 
-The instructor's interval includes 1: there is no clear avoidance of
-precise hand work, and a moderate one is not excluded. The user's
-questions do start less often during precise hand work. Screw and insert
-actions are rare in WTaG (31 of 417 moments), so WTaG does not test the
-narrow effect; the intervals for S are too wide to decide.
+*Cohen's kappa with 95% intervals (5,000 resamples of moments). Raw
+agreement for three labels: 76% (Ego-EXTRA) and 71% (WTaG) between the
+two people.*
 
-A note on these labels: a first set was made from wrongly timed
-pictures (a seek error in the frame grab). All 417 moments were labelled
-again from correct frames; the numbers above are from the second set.
+Two people agree moderately. The AI labeller agrees with each person
+about as well as the two people agree with each other. So the main limit
+is the label itself: from four still frames, holding or aligning a part
+and inserting it often look the same. This replaces our earlier check
+with a single human (kappa 0.36), which could not tell whether the
+labeller or the label was the problem.
 
-### 6.3 Furniture assembly (Ego-EXTRA): a weaker effect
+### 6.3 Furniture assembly (Ego-EXTRA)
 
-420 moments in two batches (`reports/egoextra_label_check.md`). The bike
-workshop scenario has too few screw or insert moments at random seconds
-(1 of 30) for a ratio. Furniture assembly:
+The bike workshop scenario has too few screw or insert moments at random
+seconds for a ratio, so we report furniture assembly, as in our first
+draft. Label S, observed over chance:
 
-| Sample | Speech onsets with S | Random seconds with S | Ratio |
+| Labels | Expert, unasked turn | Trainee turn | Both |
 |---|---|---|---|
-| First batch | 16% of 92 | 40% of 50 | 0.41 (0.21 to 0.70) |
-| Second batch | 23% of 120 | 30% of 60 | 0.78 (0.48 to 1.35) |
-| Both batches | 20% of 212 | 34% of 110 | 0.59 (0.40 to 0.86) |
+| AI (one labeller) | 0.60 (0.37 to 0.91) | 0.57 (0.34 to 0.90) | 0.59 (0.40 to 0.86) |
+| h1 | 0.58 (0.29 to 1.06) | 0.91 (0.53 to 1.54) | 0.74 (0.45 to 1.21) |
+| h2 | 0.43 (0.15 to 0.91) | 0.57 (0.22 to 1.13) | 0.50 (0.25 to 0.94) |
+| Agreed | 0.29 (0.00 to 0.84) | 0.78 (0.30 to 1.96) | 0.54 (0.23 to 1.17) |
 
-With both batches, unasked expert turns are at 0.60 (0.37 to 0.93) and
-trainee turns at 0.57 (0.33 to 0.89). The second batch was drawn to test
-the first, and alone it does not show the effect. We use the pooled 0.59
-and state that it is smaller than the 0.34 of HoloAssist and that the two
-batches differ.
+All four label sets point the same way: speech starts less often during
+screw and insert actions. For expert turns the agreed ratio is the
+smallest, 0.29, and its interval excludes 1. For all speech together, the
+interval of the agreed ratio includes 1, because only half of the moments
+have two labels at this version. The direction is the same as on
+HoloAssist (0.34); the size is not yet certain.
 
-### 6.4 Agreement with a human checker (furniture, first checker)
+### 6.4 Cooking (WTaG)
 
-A person who did not know the first labels, the kind of each moment or
-the hypothesis labelled 60 furniture moments (40 speech onsets, 20 random
-seconds, drawn at random from the 420) on the same four frames
-(`reports/egoextra_label_agreement.md`).
+Screw and insert actions are rare in cooking, so we use S or B (any
+precise hand work):
 
-| Labels | Agreement | Cohen's kappa |
+| Labels | Instructor, routine instruction | User, question |
 |---|---|---|
-| S, B, F | 0.68 (0.57 to 0.80) | 0.36 (0.15 to 0.56) |
-| S against the rest | 0.83 (0.73 to 0.92) | 0.37 (0.05 to 0.66) |
+| AI (one labeller) | 0.81 (0.58 to 1.09) | 0.66 (0.45 to 0.91) |
+| h1 | 0.97 (0.71 to 1.30) | 0.96 (0.69 to 1.28) |
+| h2 | 0.80 (0.55 to 1.10) | 0.73 (0.49 to 1.04) |
+| Agreed | 0.76 (0.44 to 1.22) | 0.75 (0.43 to 1.18) |
 
-This is fair agreement, not good agreement. The checker used S less
-often than the first labeller (5 against 13 of 60 moments). Of the 13
-moments that the first labeller called S, the checker called 4 S, 3 B
-and 6 F. In the moments we inspected the disagreement is about holding
-or aligning a part against inserting it, which four still frames do not
-always show. So the furniture result of section 6.3 depends on a label
-that two labellers do not apply the same way. With 60 moments the
-checker's own labels cannot test the effect (one S at 20 random seconds).
-A second checker will show whether two people agree better with each
-other than with the first labeller; if they do not, the label itself is
-the limit, not the labeller.
+No interval with human labels excludes 1. The instructor does not clearly
+avoid precise hand work in cooking. The avoidance by the user that the AI
+labels showed is not confirmed: one labeller gives almost no effect
+(0.96), the other a moderate one (0.73).
 
 ### 6.5 Reading
 
-The instructor effect appears where screw and insert actions are common
-(HoloAssist, furniture assembly) and is not testable where they are rare
-(cooking, the bike workshop). For precise hand work in general it is not
-clear outside HoloAssist. The performer's own speech avoids such work in
-all three datasets (0.40 on HoloAssist, 0.57 in furniture assembly, 0.66
-in cooking).
+The instructor effect is clear where screw and insert actions are common
+and labelled in the data (HoloAssist). In furniture assembly the human
+labels point the same way, with less certainty. In cooking, where such
+actions are rare, there is no clear effect for either speaker. Our first
+draft, with AI labels only, reported a user effect in cooking that the
+human labels do not confirm. This is one reason we replaced them.
 
 ![Figure 4](figures/fig4_across_datasets.png)
 
 *Figure 4. Speech onsets in precise hand work, observed over chance, for
 instructors (blue circles; hollow: corrections) and performers (orange
 squares). HoloAssist: labels of all videos, screw, unscrew or insert.
-Ego-EXTRA furniture: blind sample, label S. \*WTaG: blind sample, labels S
-or B, because S alone is too rare to test. Bars: 95% intervals. The
-Ego-EXTRA and WTaG values will be replaced by the two-labeller human
-labels.*
+Ego-EXTRA furniture: blind sample, label S, moments on which both human
+labellers agree. \*WTaG: blind sample, labels S or B, because S alone is
+too rare to test. Bars: 95% intervals. A lower end at 0 is drawn at the
+edge of the axis.*
 
 ## 7. Does the observation give a rule? A pre-registered rating study
 
@@ -526,53 +546,79 @@ says one sentence in one of two versions: **now** (during the action) or
 **held** (when the rule releases it, 2.5 to 7 s later). 12 clips carry a
 routine message, which is the real next instruction of the human
 instructor. 8 carry a warning ("Stop. That is the wrong part." and
-similar). Each rater sees each clip once, in a version chosen at random,
-and rates "The assistant spoke at a good moment" from 1 to 5.
+similar). Each rater sees each clip once, in a version chosen at random
+(half of each message type now, half held), and rates "The assistant
+spoke at a good moment" from 1 to 5. The unit is the rater; intervals
+come from 10,000 resamples of raters.
 
-The hypotheses, the analysis script and the exclusion rule were committed
-before any rater took part (`study/PREREGISTRATION.md`). H1: held is
-rated higher for routine messages. H2: held is not rated higher for
-warnings. H3, the main test: the difference held minus now is larger for
-routine messages than for warnings. The unit is the rater; intervals come
-from 10,000 resamples of raters.
+**Pilot** (`study/PREREGISTRATION.md`, 14 raters). It expected held
+routine messages to be rated higher. They were not: the estimate went the
+other way. So the second round was pre-registered to test the opposite
+question: do observers NOT prefer waiting?
+
+**Second round** (`study/PREREGISTRATION_v2.md`, confirmatory). The same
+clips and design, plus a consent screen, a check that the rater has not
+done the study before, and anonymous online collection. Hypotheses: **H1**,
+a held warning is rated lower than one spoken now; **H2** (main test),
+the effect of holding is larger for routine messages than for warnings;
+**H3**, observers do not rate a held routine message meaningfully higher
+(the upper end of the interval is below +0.25 points). The target was 40
+raters. **Deviation:** we could not recruit more than 17, and we closed
+collection on 2026-12-09, eight days before the pre-registered rule
+would have closed it. The decision was made before any rating was read,
+and it is recorded in the pre-registration.
 
 ### 7.2 Result
 
-14 raters; none excluded (`reports/rating_study.md`).
+Round 2: 17 raters, 1 left out by the pre-registered rule (the same
+rating for every clip), 16 used (`reports/rating_study2.md`).
 
-| Message | Now | Held | Held minus now |
-|---|---|---|---|
-| Routine | 3.74 | 3.50 | -0.24 (-0.60 to +0.14) |
-| Warning | 3.70 | 2.88 | -0.82 (-1.14 to -0.46) |
+| Held minus now | Pilot (14 raters) | Round 2 (16 raters) |
+|---|---|---|
+| Routine message | -0.24 (-0.60 to +0.14) | -0.11 (-0.54 to +0.28) |
+| Warning | -0.82 (-1.14 to -0.46) | +0.00 (-0.42 to +0.42) |
+| Routine minus warning | +0.58 (+0.02 to +1.13) | -0.11 (-0.48 to +0.29) |
 
-- **H1 is not supported.** The direction is against the prediction: 10
-  of 14 raters rated the held routine message lower.
-- **H2 is supported.** A held warning is rated clearly lower.
-- **H3** is +0.58 (+0.02 to +1.13). It meets the fixed criterion, but
-  the interval nearly touches 0 and the difference comes from the
-  warnings.
+- **H1 is not supported.** Raters did not rate a held warning lower.
+- **H2 is not supported.** The main test points slightly the wrong way.
+- **H3 is not supported.** The upper end, +0.28, is just above +0.25,
+  so a small benefit of waiting is not excluded.
 
-By the pre-registration, the failure of H1 counts against the rule.
-Observers do not prefer a routine message after the fine-motor work.
+The penalty for a held warning, the clearest result of the pilot, was not
+seen again. The pre-registration says the paper states a conclusion only
+if H2 or H3 is supported; neither is, so the rating study gives no
+evidence for or against the rule.
+
+**Exploratory, not pre-registered** (`reports/rating_sensitivity.md`).
+With the spread between raters that we observed, round 2 had 80% power
+only for differences of about 0.6 points; detecting 0.25 points would
+need about 85 to 100 raters. The main test stays between -0.23 and -0.02
+when any one rater is left out. Both rounds use the same clips, so we
+also pooled them (30 raters): holding a routine message changes the
+rating by -0.17 (-0.46 to +0.10), and holding a warning by -0.38 (-0.70
+to -0.07). The pooled routine interval is below +0.25, which agrees with
+"observers do not prefer waiting", but pooling was not planned.
 
 ![Figure 5](figures/fig5_rating.png)
 
-*Figure 5. Rating study. (a) Mean rating per cell. (b) Held minus now per
-message type. Bars: 95% intervals from resampling raters. The figure
-script uses the second round when its report exists.*
+*Figure 5. Rating study. (a) Mean rating per cell, second round. (b)
+Held minus now per message type, for the second round (filled) and the
+pilot (hollow). Bars: 95% intervals from resampling raters.*
 
 ### 7.3 Limits of the study
 
 - The raters watched another person. They did not do the task. The study
   measures what observers find well timed, not the cost to a performer.
-- 14 raters from one student society, recruited by the author.
+- Few raters: 14 in the pilot, from one student society, and 16 in the
+  second round, mostly students of computer science aged 18 to 20. All
+  were recruited by the author. The second round closed early.
 - A held message is some seconds late, and it can then describe a step
-  that the video has already passed. One rater wrote that the narration
-  and the video did not match. The design cannot separate "late" from
+  that the video has already passed. Raters wrote that the narration was
+  "a little early or maybe late". The design cannot separate "late" from
   "after the hands are free".
 - The warnings were not tied to a real mistake in the clip.
-- One departure from the plan: collection was closed after one day at 14
-  raters, not after 7 days without a new rater. The amendment was
+- The pilot also departed from its plan: it was closed after one day at
+  14 raters, not after 7 days without a new rater. That amendment was
   committed before any rating was read.
 
 ### 7.4 What the rule does in a replay
@@ -604,30 +650,31 @@ wrong action, so nobody knows whether the performer would have fixed it.
   speak. Mistakes are also rare during fine-motor work, and a performer
   who stops may be asking for the next step. The test at fixed need
   (4.4) reduces this problem and does not remove it.
-- **One labeller outside HoloAssist.** The labels of section 6 are from
-  an AI assistant, one pass. A person labels 60 moments of each sample
-  blind (`scripts/label_check_kit.py`). First furniture checker: kappa
-  0.36 for three labels, 0.37 for S against the rest (section 6.4).
-  [TO DO: second furniture checker; two cooking checkers]
-- **The furniture result is modest.** 212 onsets, two batches that
-  differ, interval 0.40 to 0.86.
+- **Labels outside HoloAssist.** Two people agree moderately (kappa
+  about 0.5) on four still frames (section 6.2). At this version 5 of the
+  12 label batches have one human labeller, so the intervals of section 6
+  are wider than they will be.
+- **The furniture result is uncertain.** The human labels point the
+  same way as HoloAssist, but with the agreed labels the interval of the
+  pooled ratio includes 1.
 - **The model does not transfer.** The hand-state classifier is trained
   on HoloAssist and is weak on other cameras and tasks.
-- **The rating study is small** and uses observers. A stronger test
-  needs the performer and a held message that is still correct when it
-  is spoken. That is a new pre-registration.
+- **The rating study is small** and uses observers: 16 raters in the
+  confirmatory round, which could detect only differences of about 0.6
+  points. A stronger test needs about 100 raters, or the performers
+  themselves and a held message that is still correct when it is spoken.
+  That is a new pre-registration.
 - **Baselines.** Section 5.4 compares the timing of ProAssist from its
   released outputs; we did not rerun the model, and its HoloAssist
   outputs cover 86 to 87 videos per split. EgoVoice announced code and
-  weights for November 2026; they were not public on 2026-11-21.
+  weights for November 2026; they were still not public on 2026-12-09.
   The released outputs also cover WTaG, but our WTaG labels exist only
   at sampled moments, so the test of section 4.1 cannot be applied
-  there without new labels. [TO DO: EgoVoice once released]
+  there without new labels.
 - **Related papers read.** Edwards 2021 and When2Talk were read in full
   on 2026-11-19; Sensible Agent and EgoIntrospect on 2026-11-21.
   Kolbeinsson 2017 is not open access; section 2 now follows its full
   abstract (fine against coarse breakpoints), not the paper body.
-  [TO DO: read the Kolbeinsson body through a library login]
   Done 2026-11-19: all 12 arXiv numbers in section 2 match the cited
   titles in arXiv's own records (EgoServe is the benchmark of the Vinci2
   paper, now cited that way). WTaG licence: the GitHub repository
@@ -635,7 +682,7 @@ wrong action, so nobody knows whether the performer would have fixed it.
   we used has no separate data licence stated; only the audio-video
   version needs a signed agreement. Plan: release only our labels
   (recording, time, label), no frames. The WTaG contact was asked on
-  2026-11-21. [TO DO: record the reply]
+  2026-11-21; no reply by 2026-12-09.
 
 ## 10. Conclusion
 
@@ -643,12 +690,46 @@ Human instructors on HoloAssist start routine speech during screw,
 unscrew and insert actions about one third as often as chance would
 give, and they do not hold back a correction. When they do speak during
 such an action, the hands stop, but we find no clear sign of more
-mistakes. The same pattern appears,
-smaller, in a labelled sample of furniture assembly, and not clearly for
-precise hand work in cooking, where only the performer's own questions
-avoid it. A video model reads the hand state well enough to
-improve onset prediction on HoloAssist. But 14 observers did not rate an
-assistant better when it held a routine message until the hands were
-free, and they rated it worse when it held a warning. The description of
-instructor behaviour stands. The step from the description to a rule for
-assistants is not supported by our data.
+mistakes. With human labels, furniture assembly points the same way with
+less certainty, and cooking shows no clear effect. A video model reads
+the hand state well enough to improve onset prediction on HoloAssist. In
+a pre-registered study, observers did not rate an assistant better when
+it held a routine message until the hands were free, and the penalty for
+a held warning seen in the pilot was not seen again. That study could
+only find large differences. The description of instructor behaviour
+stands. Whether an assistant should follow it is not shown by our data.
+
+## Statements
+
+**Ethics.** The rating study and the labelling were anonymous online
+tasks for volunteers, done without payment. The first page of the rating
+study explained the task, asked raters to confirm that they were 18 or
+older and asked for consent; no name, email or phone number was asked,
+and answers were stored under a random id. Labellers were friends of the
+author who agreed to take part; they gave a name only if they wanted to
+be thanked, and names are not part of the released data. The studies
+were not reviewed by an ethics committee. The videos come from public
+research datasets used under their licences, and we release no video
+frame.
+
+**Use of AI tools.** An AI assistant (Claude, Anthropic) wrote most of
+the analysis code under the author's direction, made the preliminary
+hand-state labels of section 6 (now replaced by human labels), and helped
+draft and edit the text. The author chose the questions, checked the
+code and the numbers against the reports, and is responsible for the
+content. Every number is produced by a script in the released code.
+
+**Data and code.** Code, the human labels (recording, time, label; no
+frames), the anonymous ratings and the reports are released
+(`release/`). HoloAssist, Ego-EXTRA and WTaG must be obtained from their
+authors.
+
+**Pre-registration.** `study/PREREGISTRATION.md` (pilot),
+`study/PREREGISTRATION_v2.md` (second round) and
+`study/label/ANALYSIS_PLAN.md` (labels), each with dated amendments, in
+the public repository.
+
+**Acknowledgements.** We thank the volunteers who labelled the moments
+and the anonymous raters.
+
+**Funding and competing interests.** None.
