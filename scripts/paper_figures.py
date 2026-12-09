@@ -156,20 +156,31 @@ def fig1_timeline():
 
 # --------------------------------------------------------------------------- figure 2
 def fig2_forest(holo):
-    eg = R("reports/egoextra_label_check.json")["sets"]["furniture assembly"]["ratio"]
-    wt = R("reports/wtag_label_check.json")["ratio"]
-    rows = [  # (group, label, [r, lo, hi], speaker, filled)
+    S, SB = "S (screw, unscrew, insert)", "S or B (any precise work)"
+    if Path("reports/relabel_human.json").exists():  # the two-person human labels replace the AI labels
+        hr = R("reports/relabel_human.json")["datasets"]
+        e = lambda k: hr["egoextra"]["ratios"][f"furniture assembly | agreed | {k}"]
+        w = lambda k: hr["wtag"]["ratios"][f"all | agreed | {k}"]
+        eg_rows = [e(f"expert, unasked long turn | {S}"), e(f"trainee, turn | {S}")]
+        wt_rows = [w(f"instructor, routine instruction | {SB}"), w(f"user, question | {SB}")]
+        tag = "blind sample,\ntwo people agree"
+    else:
+        eg = R("reports/egoextra_label_check.json")["sets"]["furniture assembly"]["ratio"]
+        wt = R("reports/wtag_label_check.json")["ratio"]
+        eg_rows = [eg[f"expert: unasked long turn | {S}"], eg[f"trainee: turn | {S}"]]
+        wt_rows = [wt[f"instructor: routine instruction | {SB}"], wt[f"user: question | {SB}"]]
+        tag = "blind sample"
+    rows = [  # (group, label, ratio dict or [r, lo, hi], speaker, filled)
         ("HoloAssist\n(labels, all videos)", "instructor, routine", holo["instructor starts, routine"]["ratio"], "i", True),
         ("", "instructor, correction", holo["instructor starts, correction"]["ratio"], "i", False),
         ("", "performer asks", holo["performer asks a question"]["ratio"], "p", True),
-        ("Ego-EXTRA, furniture\n(blind sample)", "expert, unasked", eg["expert: unasked long turn | S (screw, unscrew, insert)"]["ci95"], "i", True),
-        ("", "trainee turn", eg["trainee: turn | S (screw, unscrew, insert)"]["ci95"], "p", True),
-        ("WTaG, cooking\n(blind sample)*", "instructor, routine", wt["instructor: routine instruction | S or B (any precise work)"], "i", True),
-        ("", "user asks", wt["user: question | S or B (any precise work)"], "p", True),
+        (f"Ego-EXTRA, furniture\n({tag})", "expert, unasked", eg_rows[0], "i", True),
+        ("", "trainee turn", eg_rows[1], "p", True),
+        (f"WTaG, cooking\n({tag})*", "instructor, routine", wt_rows[0], "i", True),
+        ("", "user asks", wt_rows[1], "p", True),
     ]
-    fix = lambda r: r if isinstance(r, list) else [r["ratio"], *r["ci95"]]
-    eg_pt = {3: eg["expert: unasked long turn | S (screw, unscrew, insert)"]["ratio"],
-             4: eg["trainee: turn | S (screw, unscrew, insert)"]["ratio"]}
+    fix = lambda r: r if isinstance(r, list) else [r["ratio"], max(r["ci95"][0], 0.21), r["ci95"][1]]
+    eg_pt = {}
     fig, ax = plt.subplots(figsize=(3.4, 2.9))
     y = 0.0
     ys, labels, gy = [], [], []
@@ -277,12 +288,20 @@ def fig5_rating():
     a.legend(loc="lower left", fontsize=6.5)
     a.set_title(f"(a) mean rating ({tag}, {n} raters)", loc="left")
     keys = [("routine: held - now", "routine"), ("warning: held - now", "warning")]
-    for i, (k, lab) in enumerate(keys):
-        r = diffs[k]
-        b.plot([r["low"], r["high"]], [-i, -i], color=INK2, lw=1.6, solid_capstyle="round")
-        b.plot(r["mean"], -i, "o", color=INK, ms=5.5)
+    rounds = [(diffs, tag, INK, "o", 0.0)]
+    if p.exists():  # show the pilot next to the second round
+        rounds = [(diffs, f"second round ({n})", INK, "o", -0.12),
+                  (R("reports/rating_study.json")["all"], "pilot (14)", INK2, "D", 0.12)]
+    for dd, lab_r, col, mk, dy in rounds:
+        for i, (k, lab) in enumerate(keys):
+            r = dd[k]
+            b.plot([r["low"], r["high"]], [-i + dy, -i + dy], color=col, lw=1.6, solid_capstyle="round")
+            b.plot(r["mean"], -i + dy, mk, color=col, mfc=col if mk == "o" else "white", ms=5.5,
+                   label=lab_r if i == 0 else None)
+    if len(rounds) > 1:
+        b.legend(loc="lower left", fontsize=6.5, frameon=False)
     b.axvline(0, color=CHANCE, lw=0.8, ls=(0, (3, 2)))
-    b.set_yticks([0, -1]); b.set_yticklabels([l for _, l in keys]); b.set_ylim(-1.6, 0.6)
+    b.set_yticks([0, -1]); b.set_yticklabels([l for _, l in keys]); b.set_ylim(-2.2, 0.6)
     b.tick_params(axis="y", length=0); b.spines["left"].set_visible(False)
     b.set_xlim(-1.5, 0.75)
     b.set_xlabel("held minus now (scale points)")
