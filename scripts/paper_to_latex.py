@@ -67,9 +67,10 @@ def inline(t: str, cites: dict) -> str:
         tokens.append(s)
         return f"\x00{len(tokens) - 1}\x00"
 
-    for lit, (rep, key) in sorted(cites.items(), key=lambda kv: -len(kv[0])):
-        if lit in t:
-            t = t.replace(lit, rep + keep(f"~\\citep{{{key}}}"))
+    for lit, rep in sorted(cites.items(), key=lambda kv: -len(kv[0])):
+        if lit in t:  # "@[key1,key2]" in the replacement becomes a \citep
+            t = t.replace(lit, re.sub(r"@(t?)\[([^\]]+)\]", lambda m: keep(
+                ("\\citet{" if m.group(1) else "~\\citep{") + m.group(2) + "}"), rep))
     t = re.sub(r"`([^`]+)`", lambda m: keep(r"\texttt{" + esc(m.group(1)).replace("/", r"/\allowbreak{}") + "}"), t)
     t = re.sub(r"(https?://[^\s)]+?)([.,;]?)(?=\s|\)|$)", lambda m: keep(r"\url{" + m.group(1) + "}") + m.group(2), t)
     t = t.replace("\\*", keep("*"))
