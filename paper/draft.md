@@ -719,9 +719,9 @@ draft and edit the text. The author chose the questions, checked the
 code and the numbers against the reports, and is responsible for the
 content. Every number is produced by a script in the released code.
 
-**Data and code.** Code, the human labels (recording, time, label; no
-frames), the anonymous ratings and the reports are released
-(`release/`). HoloAssist, Ego-EXTRA and WTaG must be obtained from their
+**Data and code.** The human labels (recording, time, label; no frames)
+are in `release/`; the code, the anonymous ratings and the reports are in
+the same public repository (https://github.com/harshil-sri/ego-vision). HoloAssist, Ego-EXTRA and WTaG must be obtained from their
 authors.
 
 **Pre-registration.** `study/PREREGISTRATION.md` (pilot),

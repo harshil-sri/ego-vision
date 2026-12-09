@@ -1,0 +1,418 @@
+dataset,recording,t_s,kind,label_person_1,label_person_2,label_agreed,label_ai_preliminary
+WTaG,T1,15.38,random second,F,,,F
+WTaG,T1,129.45,random second,B,B,B,B
+WTaG,T1,193.97,random second,B,,,F
+WTaG,T1,195.52,instructor starts a routine instruction,B,B,B,F
+WTaG,T1,218.33,instructor starts a routine instruction,S,S,S,F
+WTaG,T1,221.51,user asks a question,S,S,S,F
+WTaG,T1,244.86,user asks a question,B,S,,F
+WTaG,T12,68.38,user asks a question,F,F,F,F
+WTaG,T12,217.38,instructor starts a routine instruction,F,B,,B
+WTaG,T12,218.88,user asks a question,B,B,B,B
+WTaG,T12,285.73,random second,,,,F
+WTaG,T12,289.59,random second,F,B,,F
+WTaG,T12,358.06,user asks a question,,,,F
+WTaG,T12,734.42,random second,B,B,B,F
+WTaG,T12,824.5,instructor starts a routine instruction,B,B,B,B
+WTaG,T12,837.63,instructor starts a routine instruction,B,B,B,B
+WTaG,T13,259.69,random second,S,S,S,F
+WTaG,T13,271.11,instructor starts a routine instruction,S,,,S
+WTaG,T13,385.05,user asks a question,F,F,F,F
+WTaG,T14,62.79,random second,F,B,,B
+WTaG,T14,197.89,random second,B,F,,B
+WTaG,T14,221.59,instructor starts a routine instruction,S,,,B
+WTaG,T14,341.45,user asks a question,F,,,F
+WTaG,T15,84.77,user asks a question,,,,F
+WTaG,T15,93.49,random second,F,F,F,F
+WTaG,T15,182.11,instructor starts a routine instruction,B,,,B
+WTaG,T15,202.76,user asks a question,F,F,F,F
+WTaG,T15,285.44,user asks a question,B,S,,F
+WTaG,T15,299.28,instructor starts a routine instruction,,,,F
+WTaG,T15,329.44,random second,F,F,F,B
+WTaG,T15,362.05,random second,B,F,,F
+WTaG,T15,364.5,user asks a question,B,S,,S
+WTaG,T15,431.33,instructor starts a routine instruction,F,F,F,B
+WTaG,T15,472.76,random second,F,F,F,F
+WTaG,T15,478.02,random second,S,S,S,F
+WTaG,T15,482.98,instructor starts a routine instruction,,,,B
+WTaG,T15,496.26,instructor starts a routine instruction,F,,,F
+WTaG,T15,503.91,user asks a question,F,,,F
+WTaG,T15,523.5,random second,,,,B
+WTaG,T15,575.33,random second,F,F,F,F
+WTaG,T15,591.75,random second,F,,,B
+WTaG,T16,155.48,random second,F,B,,B
+WTaG,T16,341.44,instructor starts a routine instruction,B,B,B,B
+WTaG,T16,453.18,random second,F,F,F,F
+WTaG,T16,688.81,user asks a question,,,,B
+WTaG,T17,65.69,instructor starts a routine instruction,B,B,B,B
+WTaG,T17,69.9,user asks a question,B,B,B,B
+WTaG,T17,129.16,random second,F,,,F
+WTaG,T17,175.48,random second,S,S,S,S
+WTaG,T17,224.62,instructor starts a routine instruction,F,F,F,B
+WTaG,T17,251.35,random second,F,F,F,F
+WTaG,T18,48.31,instructor starts a routine instruction,B,S,,S
+WTaG,T18,61.17,random second,F,S,,F
+WTaG,T18,69.11,user asks a question,,,,F
+WTaG,T19,61.41,random second,S,B,,B
+WTaG,T19,170.6,instructor starts a routine instruction,,,,F
+WTaG,T19,186.23,user asks a question,F,F,F,F
+WTaG,T19,310.7,instructor starts a routine instruction,B,F,,F
+WTaG,T19,317.35,user asks a question,F,F,F,F
+WTaG,T19,327.68,random second,B,B,B,B
+WTaG,T21,208.78,random second,F,F,F,F
+WTaG,T21,294.88,instructor starts a routine instruction,F,F,F,F
+WTaG,T21,368.8,user asks a question,F,F,F,F
+WTaG,T21,455.44,random second,F,,,F
+WTaG,T21,491.59,random second,,,,F
+WTaG,T21,611.33,user asks a question,F,F,F,F
+WTaG,T21,654.7,random second,F,F,F,F
+WTaG,T21,667.76,user asks a question,F,,,F
+WTaG,T21,670.62,instructor starts a routine instruction,F,,,F
+WTaG,T21,709.54,instructor starts a routine instruction,F,F,F,F
+WTaG,T24,27.99,user asks a question,F,F,F,F
+WTaG,T24,76.55,user asks a question,,,,F
+WTaG,T24,126.92,user asks a question,F,F,F,F
+WTaG,T24,221.87,random second,B,F,,B
+WTaG,T24,238.04,random second,F,,,F
+WTaG,T24,248.07,random second,F,F,F,F
+WTaG,T24,252.87,instructor starts a routine instruction,F,F,F,F
+WTaG,T24,267.09,instructor starts a routine instruction,F,F,F,F
+WTaG,T24,274.65,instructor starts a routine instruction,F,F,F,F
+WTaG,T24,469.23,instructor starts a routine instruction,F,F,F,B
+WTaG,T24,565.31,random second,F,B,,B
+WTaG,T24,684.49,random second,F,F,F,F
+WTaG,T24,760.38,instructor starts a routine instruction,F,F,F,F
+WTaG,T24,958.32,random second,F,B,,B
+WTaG,T24,972.22,user asks a question,F,F,F,F
+WTaG,T24,973.39,random second,F,B,,B
+WTaG,T24,978.68,random second,F,B,,B
+WTaG,T24,988.13,user asks a question,F,F,F,F
+WTaG,T25,331.8,user asks a question,,,,B
+WTaG,T25,443.42,instructor starts a routine instruction,,,,F
+WTaG,T25,765.26,random second,F,F,F,F
+WTaG,T26,21.18,random second,F,F,F,F
+WTaG,T26,39.12,user asks a question,,,,F
+WTaG,T26,433.23,instructor starts a routine instruction,S,F,,F
+WTaG,T28,391.47,instructor starts a routine instruction,B,S,,F
+WTaG,T28,654.59,random second,S,F,,B
+WTaG,T28,832.63,user asks a question,F,F,F,F
+WTaG,T28,837.34,random second,F,,,F
+WTaG,T29,44.04,instructor starts a routine instruction,F,F,F,F
+WTaG,T29,270.26,user asks a question,,,,B
+WTaG,T29,271.27,instructor starts a routine instruction,F,B,,B
+WTaG,T29,402.88,user asks a question,S,B,,S
+WTaG,T29,518.55,random second,B,,,F
+WTaG,T29,543.67,random second,F,,,F
+WTaG,T29,659.47,random second,F,F,F,F
+WTaG,T29,671.55,instructor starts a routine instruction,F,,,F
+WTaG,T29,698.54,user asks a question,F,F,F,F
+WTaG,T29,908.94,random second,,,,F
+WTaG,T3,29.63,random second,F,F,F,F
+WTaG,T3,89.09,user asks a question,,,,F
+WTaG,T3,116.8,instructor starts a routine instruction,F,F,F,F
+WTaG,T3,285.87,random second,B,F,,F
+WTaG,T30,60.55,random second,B,,,F
+WTaG,T30,66.84,instructor starts a routine instruction,F,F,F,F
+WTaG,T30,81.9,user asks a question,F,,,F
+WTaG,T30,91.86,instructor starts a routine instruction,F,S,,F
+WTaG,T30,114.35,random second,F,B,,B
+WTaG,T30,213.98,random second,F,F,F,F
+WTaG,T30,219.03,user asks a question,F,F,F,F
+WTaG,T30,237.17,random second,B,,,B
+WTaG,T30,400.38,user asks a question,S,S,S,S
+WTaG,T30,405.55,user asks a question,S,S,S,S
+WTaG,T30,439.24,random second,,,,B
+WTaG,T30,486.54,instructor starts a routine instruction,S,S,S,F
+WTaG,T30,492.07,instructor starts a routine instruction,F,F,F,S
+WTaG,T30,506.43,instructor starts a routine instruction,F,F,F,F
+WTaG,T30,520.21,random second,S,S,S,B
+WTaG,T30,591.99,random second,F,S,,S
+WTaG,T30,611.34,user asks a question,F,F,F,B
+WTaG,T31,6.94,user asks a question,F,F,F,F
+WTaG,T31,10.98,random second,,,,F
+WTaG,T31,37.6,random second,,,,F
+WTaG,T31,76.62,user asks a question,F,F,F,F
+WTaG,T31,112.34,random second,B,,,B
+WTaG,T31,150.03,instructor starts a routine instruction,F,F,F,F
+WTaG,T31,157.27,instructor starts a routine instruction,S,B,,B
+WTaG,T31,233.05,random second,B,B,B,B
+WTaG,T31,334.2,instructor starts a routine instruction,S,F,,F
+WTaG,T31,337.41,random second,F,,,F
+WTaG,T31,371.43,random second,F,F,F,F
+WTaG,T31,388.09,instructor starts a routine instruction,B,,,F
+WTaG,T31,485.18,random second,F,F,F,F
+WTaG,T31,520.46,user asks a question,F,,,F
+WTaG,T31,551.07,user asks a question,F,F,F,F
+WTaG,T32,16.99,random second,F,F,F,F
+WTaG,T32,23.04,user asks a question,F,F,F,F
+WTaG,T32,39.34,random second,F,F,F,F
+WTaG,T32,67.93,user asks a question,S,F,,S
+WTaG,T32,262.15,random second,B,B,B,B
+WTaG,T32,323.56,random second,B,F,,B
+WTaG,T32,370.91,instructor starts a routine instruction,F,F,F,F
+WTaG,T32,483.78,instructor starts a routine instruction,,,,F
+WTaG,T32,500.68,instructor starts a routine instruction,,,,F
+WTaG,T32,509.96,random second,F,,,F
+WTaG,T32,599.4,user asks a question,,,,B
+WTaG,T32,630.88,random second,B,B,B,B
+WTaG,T32,662.17,instructor starts a routine instruction,S,,,B
+WTaG,T32,670.49,user asks a question,,,,B
+WTaG,T32,687.62,user asks a question,B,B,B,B
+WTaG,T32,703.37,instructor starts a routine instruction,,,,B
+WTaG,T35,53.26,user asks a question,,,,F
+WTaG,T35,102.24,random second,,,,F
+WTaG,T35,112.27,random second,F,F,F,F
+WTaG,T35,124.64,instructor starts a routine instruction,B,B,B,F
+WTaG,T35,161.55,random second,,,,F
+WTaG,T35,162.58,instructor starts a routine instruction,F,F,F,F
+WTaG,T35,257.7,user asks a question,S,F,,F
+WTaG,T35,274.57,user asks a question,S,F,,F
+WTaG,T35,401.93,random second,F,F,F,F
+WTaG,T35,403.99,random second,F,B,,F
+WTaG,T35,482.32,instructor starts a routine instruction,F,F,F,F
+WTaG,T36,152.89,random second,S,S,S,B
+WTaG,T36,204.5,user asks a question,F,F,F,F
+WTaG,T36,208.45,instructor starts a routine instruction,,,,F
+WTaG,T37,243.96,user asks a question,S,F,,F
+WTaG,T37,308.05,instructor starts a routine instruction,F,,,F
+WTaG,T37,313.58,instructor starts a routine instruction,,,,F
+WTaG,T37,332.43,random second,F,F,F,F
+WTaG,T37,409.79,random second,,,,F
+WTaG,T37,554.55,random second,F,,,F
+WTaG,T37,709.57,user asks a question,F,F,F,F
+WTaG,T38,451.39,random second,B,B,B,B
+WTaG,T38,590.73,instructor starts a routine instruction,F,F,F,F
+WTaG,T38,816.73,user asks a question,,,,B
+WTaG,T39,28.74,random second,F,F,F,F
+WTaG,T39,394.7,instructor starts a routine instruction,S,F,,S
+WTaG,T39,483.87,user asks a question,F,F,F,F
+WTaG,T40,126.82,instructor starts a routine instruction,B,B,B,B
+WTaG,T40,149.45,random second,S,B,,B
+WTaG,T40,166.08,user asks a question,,,,B
+WTaG,T40,173.97,random second,F,F,F,F
+WTaG,T40,247.22,random second,B,,,F
+WTaG,T40,307.83,instructor starts a routine instruction,,,,B
+WTaG,T40,315.17,instructor starts a routine instruction,B,B,B,B
+WTaG,T40,430.77,user asks a question,,,,B
+WTaG,T40,469.87,user asks a question,S,,,B
+WTaG,T40,473.51,user asks a question,B,,,F
+WTaG,T40,506.28,random second,S,F,,S
+WTaG,T40,526.38,instructor starts a routine instruction,F,F,F,F
+WTaG,T40,529.8,random second,F,F,F,F
+WTaG,T40,554.33,random second,B,,,B
+WTaG,T40,574.04,user asks a question,F,F,F,F
+WTaG,T40,588.08,instructor starts a routine instruction,F,,,F
+WTaG,T40,625.03,random second,S,,,F
+WTaG,T40,641.03,instructor starts a routine instruction,S,S,S,B
+WTaG,T40,732.07,random second,S,S,S,S
+WTaG,T40,732.21,random second,S,S,S,S
+WTaG,T40,758.05,user asks a question,S,S,S,B
+WTaG,T41,38.2,random second,F,,,B
+WTaG,T41,71.32,random second,F,F,F,F
+WTaG,T41,113.04,user asks a question,,,,F
+WTaG,T41,131.75,user asks a question,,,,B
+WTaG,T41,165.11,random second,B,F,,B
+WTaG,T41,180.83,instructor starts a routine instruction,B,S,,B
+WTaG,T41,181.37,random second,B,B,B,B
+WTaG,T41,315.55,instructor starts a routine instruction,S,F,,S
+WTaG,T41,328.76,user asks a question,B,B,B,B
+WTaG,T41,349.82,user asks a question,S,S,S,S
+WTaG,T41,360.34,random second,F,F,F,F
+WTaG,T41,444.91,random second,B,B,B,B
+WTaG,T41,475.55,user asks a question,B,B,B,B
+WTaG,T41,574.08,random second,F,F,F,F
+WTaG,T41,641.64,instructor starts a routine instruction,,,,F
+WTaG,T41,650.06,user asks a question,B,,,F
+WTaG,T41,656.24,instructor starts a routine instruction,B,S,,F
+WTaG,T41,720.28,instructor starts a routine instruction,F,F,F,F
+WTaG,T41,764.74,instructor starts a routine instruction,B,B,B,B
+WTaG,T41,812.79,user asks a question,B,,,F
+WTaG,T41,865.26,random second,S,S,S,B
+WTaG,T41,933.04,instructor starts a routine instruction,B,B,B,B
+WTaG,T41,935.92,random second,F,B,,B
+WTaG,T41,945.65,random second,F,,,F
+WTaG,T41,996.03,random second,B,F,,B
+WTaG,T42,60.65,random second,F,,,F
+WTaG,T42,85.38,random second,F,F,F,F
+WTaG,T42,94.79,user asks a question,F,S,,F
+WTaG,T42,120.07,random second,F,S,,F
+WTaG,T42,134.37,user asks a question,S,S,S,B
+WTaG,T42,158.62,instructor starts a routine instruction,F,F,F,F
+WTaG,T42,162.26,user asks a question,,,,F
+WTaG,T42,187.26,instructor starts a routine instruction,,,,F
+WTaG,T42,310.78,instructor starts a routine instruction,,,,B
+WTaG,T42,323.55,instructor starts a routine instruction,F,S,,S
+WTaG,T42,368.16,random second,S,S,S,S
+WTaG,T42,370.5,user asks a question,B,,,F
+WTaG,T42,384.94,random second,B,B,B,B
+WTaG,T42,411.34,instructor starts a routine instruction,F,F,F,F
+WTaG,T42,416.12,random second,F,B,,F
+WTaG,T42,437.64,user asks a question,B,B,B,F
+WTaG,T42,477.4,instructor starts a routine instruction,S,F,,F
+WTaG,T42,534.94,random second,F,B,,B
+WTaG,T42,699.9,random second,,,,S
+WTaG,T42,702.95,user asks a question,F,,,S
+WTaG,T42,721.49,random second,F,,,F
+WTaG,T43,41.13,instructor starts a routine instruction,F,F,F,F
+WTaG,T43,94.14,instructor starts a routine instruction,F,F,F,F
+WTaG,T43,124.23,user asks a question,F,F,F,F
+WTaG,T43,269.75,random second,B,B,B,B
+WTaG,T43,423.66,user asks a question,B,B,B,B
+WTaG,T43,468.03,random second,B,B,B,S
+WTaG,T44,48.75,user asks a question,F,,,F
+WTaG,T44,73.28,random second,B,B,B,B
+WTaG,T44,84.9,instructor starts a routine instruction,F,F,F,F
+WTaG,T44,117.99,random second,F,,,F
+WTaG,T44,126.65,user asks a question,,,,F
+WTaG,T44,196.36,user asks a question,F,F,F,F
+WTaG,T44,209.33,instructor starts a routine instruction,F,B,,F
+WTaG,T44,217.0,instructor starts a routine instruction,F,F,F,F
+WTaG,T44,227.89,random second,B,F,,F
+WTaG,T44,230.81,random second,B,F,,F
+WTaG,T44,273.49,random second,B,,,B
+WTaG,T45,80.23,user asks a question,S,F,,F
+WTaG,T45,142.24,user asks a question,F,,,F
+WTaG,T45,171.8,instructor starts a routine instruction,S,F,,F
+WTaG,T45,194.87,instructor starts a routine instruction,S,B,,F
+WTaG,T45,357.12,random second,F,B,,B
+WTaG,T45,428.14,random second,,,,B
+WTaG,T45,454.96,random second,F,F,F,F
+WTaG,T45,503.51,user asks a question,F,B,,F
+WTaG,T45,508.96,random second,F,,,F
+WTaG,T45,544.98,instructor starts a routine instruction,F,F,F,F
+WTaG,T46,82.04,instructor starts a routine instruction,F,F,F,F
+WTaG,T46,253.02,user asks a question,S,,,B
+WTaG,T46,253.97,random second,B,B,B,B
+WTaG,T47,28.39,user asks a question,F,F,F,F
+WTaG,T47,113.05,random second,S,,,B
+WTaG,T47,234.71,random second,B,B,B,B
+WTaG,T47,418.33,instructor starts a routine instruction,,,,B
+WTaG,T47,480.12,random second,S,S,S,B
+WTaG,T47,525.33,instructor starts a routine instruction,S,S,S,S
+WTaG,T47,621.17,random second,S,,,S
+WTaG,T47,646.94,user asks a question,F,F,F,F
+WTaG,T48,18.8,random second,F,F,F,F
+WTaG,T48,87.47,user asks a question,B,F,,F
+WTaG,T48,161.58,random second,B,B,B,B
+WTaG,T48,175.82,user asks a question,B,,,B
+WTaG,T48,196.22,instructor starts a routine instruction,S,S,S,S
+WTaG,T48,205.72,instructor starts a routine instruction,,,,S
+WTaG,T48,211.87,random second,,,,B
+WTaG,T48,245.98,instructor starts a routine instruction,,,,B
+WTaG,T48,273.45,random second,S,S,S,S
+WTaG,T48,321.36,user asks a question,B,B,B,F
+WTaG,T48,377.5,random second,F,F,F,B
+WTaG,T48,411.97,random second,F,F,F,F
+WTaG,T48,414.92,user asks a question,F,F,F,F
+WTaG,T48,434.15,instructor starts a routine instruction,F,F,F,F
+WTaG,T48,477.98,user asks a question,,,,F
+WTaG,T48,564.63,random second,F,,,F
+WTaG,T48,567.21,instructor starts a routine instruction,,,,F
+WTaG,T48,583.98,user asks a question,B,B,B,B
+WTaG,T48,597.28,random second,F,F,F,B
+WTaG,T48,613.92,instructor starts a routine instruction,F,F,F,F
+WTaG,T48,620.2,random second,,,,F
+WTaG,T48,630.96,random second,F,F,F,F
+WTaG,T48,631.83,random second,F,F,F,F
+WTaG,T48,646.88,random second,F,B,,F
+WTaG,T48,700.69,user asks a question,F,,,F
+WTaG,T48,730.08,instructor starts a routine instruction,,,,F
+WTaG,T49,31.44,instructor starts a routine instruction,F,F,F,F
+WTaG,T49,35.73,user asks a question,F,F,F,F
+WTaG,T49,178.3,instructor starts a routine instruction,S,,,F
+WTaG,T49,199.35,user asks a question,F,F,F,F
+WTaG,T49,240.83,random second,B,F,,F
+WTaG,T49,243.29,user asks a question,F,F,F,F
+WTaG,T49,253.36,random second,F,S,,F
+WTaG,T49,432.49,instructor starts a routine instruction,,,,B
+WTaG,T49,505.46,random second,F,F,F,F
+WTaG,T49,830.57,random second,B,F,,F
+WTaG,T5,27.08,random second,S,F,,S
+WTaG,T5,116.29,user asks a question,B,B,B,B
+WTaG,T5,150.5,random second,B,,,F
+WTaG,T5,172.67,random second,,,,F
+WTaG,T5,185.41,user asks a question,B,,,F
+WTaG,T5,207.21,random second,B,,,B
+WTaG,T5,232.39,instructor starts a routine instruction,,,,F
+WTaG,T5,254.81,user asks a question,,,,F
+WTaG,T5,302.05,user asks a question,B,F,,B
+WTaG,T5,320.29,instructor starts a routine instruction,,,,B
+WTaG,T5,341.14,instructor starts a routine instruction,F,,,B
+WTaG,T5,343.56,random second,F,B,,B
+WTaG,T5,351.92,random second,,,,B
+WTaG,T5,450.83,instructor starts a routine instruction,F,F,F,F
+WTaG,T50,14.84,random second,F,F,F,F
+WTaG,T50,48.31,instructor starts a routine instruction,F,F,F,F
+WTaG,T50,52.98,random second,F,F,F,F
+WTaG,T50,57.76,user asks a question,F,F,F,F
+WTaG,T50,75.17,user asks a question,F,B,,F
+WTaG,T50,101.65,instructor starts a routine instruction,F,S,,F
+WTaG,T50,105.59,instructor starts a routine instruction,F,F,F,F
+WTaG,T50,113.22,random second,,,,S
+WTaG,T50,117.23,random second,S,,,F
+WTaG,T50,232.86,random second,B,S,,B
+WTaG,T50,281.52,random second,S,F,,F
+WTaG,T50,293.57,user asks a question,,,,F
+WTaG,T50,352.13,instructor starts a routine instruction,S,F,,F
+WTaG,T50,360.26,user asks a question,S,S,S,B
+WTaG,T53,17.41,random second,F,F,F,F
+WTaG,T53,324.68,user asks a question,,,,B
+WTaG,T53,378.35,random second,F,B,,B
+WTaG,T53,394.91,random second,,,,F
+WTaG,T53,425.03,user asks a question,F,F,F,F
+WTaG,T53,465.07,instructor starts a routine instruction,F,F,F,F
+WTaG,T53,480.47,instructor starts a routine instruction,F,F,F,F
+WTaG,T53,506.86,instructor starts a routine instruction,,,,F
+WTaG,T53,586.77,random second,,,,S
+WTaG,T53,648.79,user asks a question,F,F,F,F
+WTaG,T54,44.5,user asks a question,F,,,F
+WTaG,T54,69.75,random second,B,B,B,B
+WTaG,T54,109.28,random second,F,,,F
+WTaG,T54,110.03,user asks a question,F,F,F,F
+WTaG,T54,161.12,instructor starts a routine instruction,B,B,B,B
+WTaG,T54,167.6,instructor starts a routine instruction,S,,,B
+WTaG,T54,177.08,random second,,,,S
+WTaG,T54,191.45,user asks a question,F,F,F,F
+WTaG,T54,197.39,instructor starts a routine instruction,,,,B
+WTaG,T54,204.83,user asks a question,S,F,,F
+WTaG,T54,222.68,user asks a question,,,,F
+WTaG,T54,238.87,random second,F,B,,F
+WTaG,T54,269.88,random second,F,F,F,F
+WTaG,T54,290.35,instructor starts a routine instruction,F,S,,F
+WTaG,T54,298.91,random second,B,S,,S
+WTaG,T54,304.96,instructor starts a routine instruction,B,B,B,B
+WTaG,T54,347.68,instructor starts a routine instruction,S,S,S,F
+WTaG,T54,360.55,random second,F,F,F,F
+WTaG,T54,393.83,user asks a question,F,F,F,F
+WTaG,T54,423.15,user asks a question,B,S,,F
+WTaG,T54,426.59,random second,B,,,F
+WTaG,T54,466.43,instructor starts a routine instruction,F,,,F
+WTaG,T54,523.06,random second,F,F,F,F
+WTaG,T54,556.09,random second,,,,F
+WTaG,T54,559.0,random second,,,,F
+WTaG,T54,610.88,random second,F,,,F
+WTaG,T54,612.08,random second,F,F,F,F
+WTaG,T54,644.66,instructor starts a routine instruction,F,F,F,F
+WTaG,T54,659.36,user asks a question,F,,,F
+WTaG,T55a,103.8,user asks a question,F,F,F,F
+WTaG,T55a,246.71,random second,F,F,F,F
+WTaG,T55a,251.67,instructor starts a routine instruction,F,F,F,F
+WTaG,T55a,317.19,random second,F,,,B
+WTaG,T6,92.4,random second,B,,,F
+WTaG,T6,165.8,user asks a question,F,B,,F
+WTaG,T6,172.66,instructor starts a routine instruction,F,F,F,F
+WTaG,T6,191.06,random second,S,S,S,F
+WTaG,T7,246.86,instructor starts a routine instruction,F,F,F,F
+WTaG,T7,320.96,random second,F,F,F,F
+WTaG,T7,389.05,user asks a question,,,,F
+WTaG,T7,407.47,instructor starts a routine instruction,B,F,,F
+WTaG,T7,422.23,user asks a question,F,F,F,F
+WTaG,T7,494.55,random second,S,S,S,B
+WTaG,T8,38.31,random second,F,F,F,F
+WTaG,T8,155.01,user asks a question,F,F,F,F
+WTaG,T8,163.96,instructor starts a routine instruction,F,,,F
+WTaG,T8,467.9,random second,F,B,,B
+WTaG,T9,25.37,random second,F,F,F,F
+WTaG,T9,66.64,instructor starts a routine instruction,F,F,F,F
+WTaG,T9,104.29,user asks a question,F,F,F,F
+WTaG,T9,282.63,random second,B,B,B,B
