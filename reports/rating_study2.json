@@ -1,0 +1,339 @@
+{
+  "raters_received": 17,
+  "no_consent": 0,
+  "incomplete": 0,
+  "same_rating_everywhere": 1,
+  "used": 16,
+  "heard_voice": 16,
+  "tests": {
+    "H1 warning: held < now": {
+      "supported": false,
+      "mean": 0.0,
+      "low": -0.421875,
+      "high": 0.421875,
+      "raters_above_0": 8,
+      "raters_below_0": 7,
+      "n": 16
+    },
+    "H2 interaction > 0 (main test)": {
+      "supported": false,
+      "mean": -0.11458333333333337,
+      "low": -0.48437500000000006,
+      "high": 0.2916666666666666,
+      "raters_above_0": 5,
+      "raters_below_0": 11,
+      "n": 16
+    },
+    "H3 routine: held - now below +0.25": {
+      "supported": false,
+      "held_worse_than_now": false,
+      "mean": -0.11458333333333337,
+      "low": -0.5416666666666667,
+      "high": 0.2812499999999999,
+      "raters_above_0": 9,
+      "raters_below_0": 6,
+      "n": 16
+    }
+  },
+  "all": {
+    "cells": {
+      "routine, now": {
+        "mean": 3.583333333333333,
+        "low": 3.197916666666667,
+        "high": 3.9583333333333335,
+        "raters_above_0": 16,
+        "raters_below_0": 0,
+        "n": 16
+      },
+      "routine, held": {
+        "mean": 3.46875,
+        "low": 3.208333333333333,
+        "high": 3.75,
+        "raters_above_0": 16,
+        "raters_below_0": 0,
+        "n": 16
+      },
+      "warning, now": {
+        "mean": 3.6875,
+        "low": 3.359375,
+        "high": 4.046875,
+        "raters_above_0": 16,
+        "raters_below_0": 0,
+        "n": 16
+      },
+      "warning, held": {
+        "mean": 3.6875,
+        "low": 3.3125,
+        "high": 4.046875,
+        "raters_above_0": 16,
+        "raters_below_0": 0,
+        "n": 16
+      }
+    },
+    "routine: held - now": {
+      "mean": -0.11458333333333337,
+      "low": -0.5416666666666667,
+      "high": 0.2812499999999999,
+      "raters_above_0": 9,
+      "raters_below_0": 6,
+      "n": 16
+    },
+    "warning: held - now": {
+      "mean": 0.0,
+      "low": -0.421875,
+      "high": 0.421875,
+      "raters_above_0": 8,
+      "raters_below_0": 7,
+      "n": 16
+    },
+    "interaction: (routine held - now) - (warning held - now)": {
+      "mean": -0.11458333333333337,
+      "low": -0.48437500000000006,
+      "high": 0.2916666666666666,
+      "raters_above_0": 5,
+      "raters_below_0": 11,
+      "n": 16
+    }
+  },
+  "clips": {
+    "c01": {
+      "type": "routine",
+      "now": [
+        3.0,
+        6
+      ],
+      "held": [
+        2.9,
+        10
+      ]
+    },
+    "c02": {
+      "type": "routine",
+      "now": [
+        2.8,
+        10
+      ],
+      "held": [
+        3.0,
+        6
+      ]
+    },
+    "c03": {
+      "type": "routine",
+      "now": [
+        3.8,
+        10
+      ],
+      "held": [
+        3.3333333333333335,
+        6
+      ]
+    },
+    "c04": {
+      "type": "routine",
+      "now": [
+        3.4444444444444446,
+        9
+      ],
+      "held": [
+        2.7142857142857144,
+        7
+      ]
+    },
+    "c05": {
+      "type": "routine",
+      "now": [
+        4.125,
+        8
+      ],
+      "held": [
+        3.125,
+        8
+      ]
+    },
+    "c06": {
+      "type": "routine",
+      "now": [
+        3.7777777777777777,
+        9
+      ],
+      "held": [
+        2.857142857142857,
+        7
+      ]
+    },
+    "c07": {
+      "type": "routine",
+      "now": [
+        3.8,
+        10
+      ],
+      "held": [
+        4.333333333333333,
+        6
+      ]
+    },
+    "c08": {
+      "type": "routine",
+      "now": [
+        3.5,
+        6
+      ],
+      "held": [
+        3.7,
+        10
+      ]
+    },
+    "c09": {
+      "type": "routine",
+      "now": [
+        3.8333333333333335,
+        6
+      ],
+      "held": [
+        3.5,
+        10
+      ]
+    },
+    "c10": {
+      "type": "routine",
+      "now": [
+        3.5714285714285716,
+        7
+      ],
+      "held": [
+        4.333333333333333,
+        9
+      ]
+    },
+    "c11": {
+      "type": "routine",
+      "now": [
+        3.3333333333333335,
+        6
+      ],
+      "held": [
+        3.8,
+        10
+      ]
+    },
+    "c12": {
+      "type": "routine",
+      "now": [
+        3.888888888888889,
+        9
+      ],
+      "held": [
+        3.857142857142857,
+        7
+      ]
+    },
+    "c13": {
+      "type": "warning",
+      "now": [
+        3.8333333333333335,
+        6
+      ],
+      "held": [
+        3.5,
+        10
+      ]
+    },
+    "c14": {
+      "type": "warning",
+      "now": [
+        3.5714285714285716,
+        7
+      ],
+      "held": [
+        3.3333333333333335,
+        9
+      ]
+    },
+    "c15": {
+      "type": "warning",
+      "now": [
+        4.166666666666667,
+        6
+      ],
+      "held": [
+        4.2,
+        10
+      ]
+    },
+    "c16": {
+      "type": "warning",
+      "now": [
+        3.909090909090909,
+        11
+      ],
+      "held": [
+        3.8,
+        5
+      ]
+    },
+    "c17": {
+      "type": "warning",
+      "now": [
+        3.5555555555555554,
+        9
+      ],
+      "held": [
+        4.428571428571429,
+        7
+      ]
+    },
+    "c18": {
+      "type": "warning",
+      "now": [
+        3.0,
+        7
+      ],
+      "held": [
+        3.4444444444444446,
+        9
+      ]
+    },
+    "c19": {
+      "type": "warning",
+      "now": [
+        3.375,
+        8
+      ],
+      "held": [
+        3.375,
+        8
+      ]
+    },
+    "c20": {
+      "type": "warning",
+      "now": [
+        4.0,
+        10
+      ],
+      "held": [
+        3.5,
+        6
+      ]
+    }
+  },
+  "median_minutes_rating": 1.0532666666666666,
+  "age": {
+    "18-20": 11,
+    "not given": 5
+  },
+  "field": {
+    "Computer science, AI or IT": 10,
+    "not given": 5,
+    "Other engineering": 1
+  },
+  "comments": [
+    "a bit off",
+    "Sometimes it says after done",
+    "The timing is somewhere correct on some clips",
+    "AI IS somewhere correct but always a little early or maybe late",
+    "Maybe we can fine tune it more but till now it's almost perfect",
+    "The way Ai intruct it gives a proper mechanic feel",
+    "The timing of the assistant was not up to mark in many clips ."
+  ]
+}

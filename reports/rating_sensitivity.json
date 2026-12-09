@@ -1,0 +1,52 @@
+{
+  "n_round2": 16,
+  "n_pilot": 14,
+  "sensitivity_80pct_power": {
+    "routine: held - now": {
+      "sd_between_raters": 0.862,
+      "smallest_detectable": 0.604,
+      "raters_needed_for_0.25": 94
+    },
+    "warning: held - now": {
+      "sd_between_raters": 0.904,
+      "smallest_detectable": 0.633,
+      "raters_needed_for_0.25": 103
+    },
+    "interaction: (routine held - now) - (warning held - now)": {
+      "sd_between_raters": 0.812,
+      "smallest_detectable": 0.569,
+      "raters_needed_for_0.25": 83
+    }
+  },
+  "leave_one_out_H2": [
+    -0.228,
+    -0.022
+  ],
+  "pooled_pilot_and_round2": {
+    "routine: held - now": {
+      "mean": -0.1722222222222222,
+      "low": -0.45569444444444446,
+      "high": 0.09999999999999999,
+      "raters_above_0": 13,
+      "raters_below_0": 16,
+      "n": 30
+    },
+    "warning: held - now": {
+      "mean": -0.38333333333333336,
+      "low": -0.7,
+      "high": -0.075,
+      "raters_above_0": 10,
+      "raters_below_0": 18,
+      "n": 30
+    },
+    "interaction: (routine held - now) - (warning held - now)": {
+      "mean": 0.2111111111111112,
+      "low": -0.13611111111111113,
+      "high": 0.5638888888888889,
+      "raters_above_0": 16,
+      "raters_below_0": 14,
+      "n": 30
+    },
+    "n": 30
+  }
+}
