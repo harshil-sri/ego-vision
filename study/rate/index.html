@@ -56,6 +56,9 @@
 const VERSION = "v2";
 const ENDPOINT = (window.STUDY_ENDPOINT || "").trim();
 const S = window.STUDY, app = document.getElementById("app"), bar = document.getElementById("bar");
+// Collection closed on 2026-12-09 (amendment in study/PREREGISTRATION_v2.md): no new ratings are taken.
+const CLOSED = true;
+if (CLOSED) { app.innerHTML = "<h1>This study is closed</h1><p>Thank you for your interest. Collection ended on 9 December 2026, so no new answers are taken.</p>"; throw new Error("study closed"); }
 const rnd = () => crypto.getRandomValues(new Uint32Array(1))[0] / 2 ** 32;
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const el = (html) => { app.innerHTML = html; window.scrollTo(0, 0); };

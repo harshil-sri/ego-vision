@@ -72,3 +72,8 @@ set; the paper reports how well they agree with the humans.
   The next fastest result has a median of 1.36 s. The excluded batches go
   to other labellers. The script reports which runs the rule excludes,
   and the paper reports the rule and the excluded runs.
+- **2026-12-09, after the rule above was committed:** the first agreement
+  and onset numbers were computed on that day, with 7 of 12 batches
+  labelled by two people. From here on the rules are frozen. Any later
+  change to them would be made after seeing results, and the paper would
+  say so.

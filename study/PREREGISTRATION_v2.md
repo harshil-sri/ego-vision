@@ -119,3 +119,6 @@ show that urgency has no effect, only that a large one was not found.
   analysis is the pre-registered one, unchanged. The paper reports the
   early closing and the smaller sample. A sensitivity analysis, marked as
   exploratory, reports the smallest effect this sample could detect.
+  The rating page shows "study closed" from 2026-12-09, and the analysed
+  export (`study/responses_v2/ratings.csv`, 17 results) is the one
+  committed on that day.
