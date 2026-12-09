@@ -110,3 +110,12 @@ show that urgency has no effect, only that a large one was not found.
   closes at 60 raters or at the end of 2026-12-10, whichever comes first;
   if fewer than 40 raters have finished by then, it is extended once to the
   end of 2026-12-17. The date of closing is added here when it happens.
+- **2026-12-09: collection closed early (deviation).** On 2026-12-09, 17
+  results had come in, against the target of 40. The stopping rule above
+  would have kept collection open until the end of 2026-12-17. The author
+  could not find more raters, so collection was closed on 2026-12-09,
+  eight days early. This decision was made before any rating was looked
+  at; until then only the number of results had been checked. The
+  analysis is the pre-registered one, unchanged. The paper reports the
+  early closing and the smaller sample. A sensitivity analysis, marked as
+  exploratory, reports the smallest effect this sample could detect.

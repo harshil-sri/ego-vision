@@ -62,3 +62,13 @@ set; the paper reports how well they agree with the humans.
   computed): the same labeller's third result, egoextra-4 (70 moments in
   2.6 min), is not counted either. It was done straight before the two
   results above, so it is not trusted. The batch goes to another person.
+- **2026-12-09** (still before any agreement or onset number was
+  computed; only answer times had been seen): the two exclusions above
+  are replaced by one rule that applies to every result. A result is not
+  counted if its median time per moment is under 1 s, because at that
+  speed the four pictures cannot be looked at. The rule excludes the
+  three results already excluded (medians 0.23 to 0.41 s) and one more:
+  wtag-2 by another labeller (median 0.98 s; 37 of 70 moments under 1 s).
+  The next fastest result has a median of 1.36 s. The excluded batches go
+  to other labellers. The script reports which runs the rule excludes,
+  and the paper reports the rule and the excluded runs.
