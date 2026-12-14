@@ -559,3 +559,19 @@ Tests: 135 passed.
   4. `python -m scripts.make_release`, `python -m scripts.paper_figures`,
      `python -m scripts.paper_to_latex` (it warns if a citation text moved).
   5. Take the labelling pages (`study/label/`) offline.
+
+## 2026-12-14 — IJHCS chosen; journal build
+
+- Journal: International Journal of Human-Computer Studies (Elsevier,
+  subscription route free; preprints allowed; single-anonymized review).
+  Elsevier policy asks for an ethics statement with an approval number or
+  a reason for exemption: ask the college for an exemption letter.
+- `python -m scripts.paper_to_latex --journal ijhcs` builds
+  `paper/latex/ijhcs.tex` (elsarticle) and checks the limits (abstract
+  247/250 words, 5 highlights of at most 85 characters, 6 keywords).
+  Journal-only files: `paper/ijhcs/` (statements, highlights, cover letter).
+- Title page: Harshil Srivastav, VIPS-TC Delhi. Labellers thanked by name
+  (seven; the excluded labeller is not named).
+- Labels: still 22 results on 2026-12-14; the 6 missing ones are pending.
+- Still needed from the author: bio (100 words) and photo, Zenodo DOI for
+  the data deposit, TechRxiv upload, the ethics letter.
