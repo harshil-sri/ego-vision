@@ -650,7 +650,9 @@
         "wtag-1": [
           "L06"
         ],
-        "wtag-2": [],
+        "wtag-2": [
+          "L06"
+        ],
         "wtag-3": [
           "L05",
           "L07"
@@ -698,30 +700,30 @@
           ]
         },
         "ai vs h1 | S, B, F": {
-          "n": 347,
-          "agreement": 0.692,
-          "kappa": 0.427,
+          "n": 417,
+          "agreement": 0.674,
+          "kappa": 0.392,
           "ci95": [
-            0.342,
-            0.509
+            0.31,
+            0.467
           ]
         },
         "ai vs h1 | S vs not S": {
-          "n": 347,
-          "agreement": 0.859,
-          "kappa": 0.357,
+          "n": 417,
+          "agreement": 0.863,
+          "kappa": 0.346,
           "ci95": [
             0.216,
-            0.487
+            0.471
           ]
         },
         "ai vs h1 | S or B vs F": {
-          "n": 347,
-          "agreement": 0.758,
-          "kappa": 0.489,
+          "n": 417,
+          "agreement": 0.741,
+          "kappa": 0.452,
           "ci95": [
-            0.397,
-            0.583
+            0.364,
+            0.539
           ]
         },
         "ai vs h2 | S, B, F": {
@@ -729,8 +731,8 @@
           "agreement": 0.758,
           "kappa": 0.553,
           "ci95": [
-            0.459,
-            0.638
+            0.463,
+            0.641
           ]
         },
         "ai vs h2 | S vs not S": {
@@ -738,8 +740,8 @@
           "agreement": 0.863,
           "kappa": 0.372,
           "ci95": [
-            0.217,
-            0.521
+            0.21,
+            0.522
           ]
         },
         "ai vs h2 | S or B vs F": {
@@ -747,7 +749,7 @@
           "agreement": 0.805,
           "kappa": 0.59,
           "ci95": [
-            0.488,
+            0.487,
             0.685
           ]
         }
@@ -760,7 +762,7 @@
           "random": 0.084,
           "ratio": 0.89,
           "ci95": [
-            0.35,
+            0.34,
             1.98
           ]
         },
@@ -772,7 +774,7 @@
           "ratio": 0.81,
           "ci95": [
             0.58,
-            1.09
+            1.08
           ]
         },
         "all | ai | user, question | S (screw, unscrew, insert)": {
@@ -782,8 +784,8 @@
           "random": 0.084,
           "ratio": 0.7,
           "ci95": [
-            0.21,
-            1.65
+            0.23,
+            1.63
           ]
         },
         "all | ai | user, question | S or B (any precise work)": {
@@ -794,7 +796,7 @@
           "ratio": 0.66,
           "ci95": [
             0.45,
-            0.91
+            0.9
           ]
         },
         "all | ai | either (both pooled) | S (screw, unscrew, insert)": {
@@ -804,8 +806,8 @@
           "random": 0.084,
           "ratio": 0.79,
           "ci95": [
-            0.37,
-            1.57
+            0.39,
+            1.63
           ]
         },
         "all | ai | either (both pooled) | S or B (any precise work)": {
@@ -820,69 +822,69 @@
           ]
         },
         "all | h1 | instructor, routine instruction | S (screw, unscrew, insert)": {
-          "n_onsets": 97,
-          "n_random": 156,
-          "onset": 0.206,
-          "random": 0.147,
-          "ratio": 1.4,
+          "n_onsets": 120,
+          "n_random": 178,
+          "onset": 0.192,
+          "random": 0.146,
+          "ratio": 1.31,
           "ci95": [
-            0.78,
-            2.46
+            0.77,
+            2.23
           ]
         },
         "all | h1 | instructor, routine instruction | S or B (any precise work)": {
-          "n_onsets": 97,
-          "n_random": 156,
-          "onset": 0.412,
-          "random": 0.423,
-          "ratio": 0.97,
+          "n_onsets": 120,
+          "n_random": 178,
+          "onset": 0.4,
+          "random": 0.416,
+          "ratio": 0.96,
           "ci95": [
-            0.71,
-            1.3
+            0.72,
+            1.26
           ]
         },
         "all | h1 | user, question | S (screw, unscrew, insert)": {
-          "n_onsets": 94,
-          "n_random": 156,
-          "onset": 0.17,
-          "random": 0.147,
-          "ratio": 1.15,
+          "n_onsets": 119,
+          "n_random": 178,
+          "onset": 0.143,
+          "random": 0.146,
+          "ratio": 0.98,
           "ci95": [
-            0.61,
-            2.1
+            0.52,
+            1.71
           ]
         },
         "all | h1 | user, question | S or B (any precise work)": {
-          "n_onsets": 94,
-          "n_random": 156,
-          "onset": 0.404,
-          "random": 0.423,
-          "ratio": 0.96,
+          "n_onsets": 119,
+          "n_random": 178,
+          "onset": 0.395,
+          "random": 0.416,
+          "ratio": 0.95,
           "ci95": [
-            0.69,
-            1.28
+            0.71,
+            1.25
           ]
         },
         "all | h1 | either (both pooled) | S (screw, unscrew, insert)": {
-          "n_onsets": 191,
-          "n_random": 156,
-          "onset": 0.188,
-          "random": 0.147,
-          "ratio": 1.28,
+          "n_onsets": 239,
+          "n_random": 178,
+          "onset": 0.167,
+          "random": 0.146,
+          "ratio": 1.15,
           "ci95": [
-            0.79,
-            2.13
+            0.74,
+            1.88
           ]
         },
         "all | h1 | either (both pooled) | S or B (any precise work)": {
-          "n_onsets": 191,
-          "n_random": 156,
-          "onset": 0.408,
-          "random": 0.423,
-          "ratio": 0.97,
+          "n_onsets": 239,
+          "n_random": 178,
+          "onset": 0.397,
+          "random": 0.416,
+          "ratio": 0.96,
           "ci95": [
             0.75,
-            1.23
+            1.22
           ]
         },
         "all | h2 | instructor, routine instruction | S (screw, unscrew, insert)": {
@@ -893,7 +895,7 @@
           "ratio": 1.08,
           "ci95": [
             0.53,
-            2.0
+            2.07
           ]
         },
         "all | h2 | instructor, routine instruction | S or B (any precise work)": {
@@ -914,7 +916,7 @@
           "random": 0.158,
           "ratio": 1.01,
           "ci95": [
-            0.47,
+            0.48,
             1.94
           ]
         },
@@ -925,7 +927,7 @@
           "random": 0.475,
           "ratio": 0.73,
           "ci95": [
-            0.49,
+            0.48,
             1.04
           ]
         },
@@ -936,8 +938,8 @@
           "random": 0.158,
           "ratio": 1.05,
           "ci95": [
-            0.6,
-            1.88
+            0.62,
+            1.89
           ]
         },
         "all | h2 | either (both pooled) | S or B (any precise work)": {
@@ -959,7 +961,7 @@
           "ratio": 0.61,
           "ci95": [
             0.18,
-            1.46
+            1.44
           ]
         },
         "all | agreed | instructor, routine instruction | S or B (any precise work)": {
@@ -969,8 +971,8 @@
           "random": 0.392,
           "ratio": 0.76,
           "ci95": [
-            0.44,
-            1.22
+            0.45,
+            1.2
           ]
         },
         "all | agreed | user, question | S (screw, unscrew, insert)": {
@@ -980,8 +982,8 @@
           "random": 0.165,
           "ratio": 0.73,
           "ci95": [
-            0.26,
-            1.73
+            0.24,
+            1.7
           ]
         },
         "all | agreed | user, question | S or B (any precise work)": {
@@ -991,8 +993,8 @@
           "random": 0.392,
           "ratio": 0.75,
           "ci95": [
-            0.43,
-            1.18
+            0.44,
+            1.2
           ]
         },
         "all | agreed | either (both pooled) | S (screw, unscrew, insert)": {
@@ -1013,8 +1015,8 @@
           "random": 0.392,
           "ratio": 0.76,
           "ci95": [
-            0.52,
-            1.15
+            0.51,
+            1.12
           ]
         }
       }
@@ -1035,11 +1037,6 @@
       "batch": "egoextra-6",
       "run": "1q4h3v0q68",
       "median_s": 0.23
-    },
-    {
-      "batch": "wtag-2",
-      "run": "4n5w1k3x57",
-      "median_s": 0.98
     }
   ]
 }

@@ -433,14 +433,16 @@ seconds of the same recordings. The primary result is the set of moments
 on which both people chose the same label (agreed). A conclusion needs
 the same direction with each labeller alone (h1, h2).
 
-Seven volunteers gave 18 results that count. A rule applied to every
-result excludes four more: a result does not count if its median time
+Seven volunteers gave 19 results that count. A rule applied to every
+result excludes three more: a result does not count if its median time
 per moment is under 1 s, because the four pictures cannot be looked at
-that fast (medians of the excluded results: 0.23 to 0.98 s; next fastest
+that fast (medians of the excluded results: 0.23 to 0.41 s; next fastest
 counted result: 1.36 s). The rule was fixed before any agreement was
-computed. At this version, 3 of 6 Ego-EXTRA batches (210 moments) and 4
-of 6 WTaG batches (277 moments) have two labellers. Every Ego-EXTRA
-moment and 347 WTaG moments have at least one
+computed. One labeller repeated one WTaG batch after the speed check had
+excluded the first attempt (median 0.98 s); the repeat (median 2.0 s)
+is used in place of the first attempt, with 5 of 70 labels changed. At this version, 3 of 6 Ego-EXTRA batches (210 moments) and 4
+of 6 WTaG batches (277 moments) have two labellers. Every moment in both
+datasets has at least one
 (`reports/relabel_human.md`).
 
 ### 6.2 How well do two people agree?
@@ -449,7 +451,7 @@ moment and 347 WTaG moments have at least one
 |---|---|---|---|---|
 | Ego-EXTRA | S, B, F | 0.50 (0.39 to 0.61) | 0.46 (0.39 to 0.54) | 0.47 (0.37 to 0.57) |
 | Ego-EXTRA | S against the rest | 0.62 (0.46 to 0.76) | | |
-| WTaG | S, B, F | 0.49 (0.40 to 0.58) | 0.43 (0.34 to 0.51) | 0.55 (0.46 to 0.64) |
+| WTaG | S, B, F | 0.49 (0.40 to 0.58) | 0.39 (0.31 to 0.47) | 0.55 (0.46 to 0.64) |
 | WTaG | S against the rest | 0.47 (0.32 to 0.60) | | |
 
 *Cohen's kappa with 95% intervals (5,000 resamples of moments). Raw
@@ -490,10 +492,10 @@ precise hand work):
 
 | Labels | Instructor, routine instruction | User, question |
 |---|---|---|
-| AI (one labeller) | 0.81 (0.58 to 1.09) | 0.66 (0.45 to 0.91) |
-| h1 | 0.97 (0.71 to 1.30) | 0.96 (0.69 to 1.28) |
-| h2 | 0.80 (0.55 to 1.10) | 0.73 (0.49 to 1.04) |
-| Agreed | 0.76 (0.44 to 1.22) | 0.75 (0.43 to 1.18) |
+| AI (one labeller) | 0.81 (0.58 to 1.08) | 0.66 (0.45 to 0.90) |
+| h1 | 0.96 (0.72 to 1.26) | 0.95 (0.71 to 1.25) |
+| h2 | 0.80 (0.55 to 1.10) | 0.73 (0.48 to 1.04) |
+| Agreed | 0.76 (0.45 to 1.20) | 0.75 (0.44 to 1.20) |
 
 No interval with human labels excludes 1. The instructor does not clearly
 avoid precise hand work in cooking. The avoidance by the user that the AI

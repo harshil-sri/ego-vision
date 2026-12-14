@@ -77,3 +77,10 @@ set; the paper reports how well they agree with the humans.
   labelled by two people. From here on the rules are frozen. Any later
   change to them would be made after seeing results, and the paper would
   say so.
+
+- **2026-12-14, repeat of one batch:** the labeller whose wtag-2 result
+  was excluded by the speed rule (median 0.98 s) repeated wtag-2 in the
+  same browser and emailed the result (median 2.0 s, 5 of 70 labels
+  changed). Under the existing rule that the later copy of a run is kept,
+  the repeat replaces the first attempt. The author decided to count it
+  after seeing the agreement numbers of 2026-12-09; the paper says so.
