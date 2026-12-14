@@ -9,52 +9,27 @@ is named next to each result.
 ## Abstract
 
 An assistant that watches a task through a head-worn camera must decide
-when to speak. Recent systems decide from what the task needs: a step
-ended, or a mistake happened. We ask a second question: does the moment
-also depend on what the hands are doing?
-
-We measure when human instructors start to speak in HoloAssist (166 hours
-of assembly and device tasks with labels for every hand action). While
-the performer screws, unscrews or inserts a part, routine instructor
-speech starts at 0.34 times the rate that chance would give. The
-performer's own questions start at 0.40 times chance. The effect belongs
-to these three actions, not to precise work in general and not to long
-actions. Urgency changes it: when a mistake is in progress, the
-correction is not delayed by such an action (odds ratio 0.99, 95%
-interval 0.84 to 1.20). A pending instruction comes most often 1 to 2 s
-after the hands become free. When an instructor does speak during such
-an action, the hands stop sooner, and we find no robust rise in
-mistakes. A small classifier on frozen video features reads
+when to speak. Current systems use the state of the task. We ask whether
+the moment also depends on what the hands are doing. In HoloAssist (166
+hours, every hand action labelled), routine instructor speech starts
+during screw, unscrew and insert actions at 0.34 times chance, and the
+performer's own questions at 0.40 times chance. The effect belongs to
+these three actions, not to precise or long actions in general. A
+correction of a mistake in progress is not delayed (odds ratio 0.99, 95%
+interval 0.84 to 1.20). A classifier on frozen video features reads
 the hand state well enough to improve the prediction of speech onsets
-(average precision 0.119 to 0.161). A published proactive assistant,
-ProAssist, also speaks less during these actions in its released
-outputs (0.61 times chance), less strongly than the instructors of the
-same videos (0.49), and it speaks least while the hands are idle, where
-the instructors speak most.
-
-Outside HoloAssist, volunteers labelled blind samples of two other
-datasets, two people per moment. They agree moderately with each other
-(Cohen's kappa 0.49 to 0.50 for three labels), and about as well as the
-AI assistant that made our first labels agrees with each of them. In
-furniture assembly (Ego-EXTRA), expert speech starts less often during
-screw and insert actions with every label set (0.29 to 0.60 times
-chance), but with the moments on which both people agree, the ratio for
-expert and trainee speech together, 0.54, has an interval that includes
-chance (0.23 to 1.17). In cooking (WTaG), neither the instructor nor the
-user clearly avoids precise hand work (0.76 and 0.75, intervals
-include 1).
-
-Last, we test whether the observation gives a rule for an assistant. In a
-pre-registered rating study, observers rated the same message spoken
-during the action or held until the hands were free. Collection closed
-early at 16 usable raters (target 40). No pre-registered test was
-supported: holding changed the rating by -0.11 points on a 5-point scale
-for routine messages (interval -0.54 to +0.28) and by 0.00 for warnings
-(-0.42 to +0.42). The clear penalty for a held warning in a 14-rater
-pilot (-0.82) was not seen again. With this sample only differences of
-about 0.6 points could be detected. We report a description of human
-instructors and no evidence for the rule. We do not claim that an
-assistant should wait.
+(average precision 0.119 to 0.161), but it does not transfer to other
+datasets. The published assistant ProAssist avoids these actions less
+strongly than the instructors (0.61 against 0.49 times chance). In two
+other datasets, pairs of volunteers labelled moments blind (Cohen's kappa
+about 0.5). Experts in furniture assembly point the same way (0.54 times
+chance, interval 0.23 to 1.17); cooking shows no clear effect. In a
+pre-registered rating study with 16 raters (target 40), observers did not
+prefer a message held until the hands were free: -0.11 points on a
+5-point scale for routine messages (interval -0.54 to +0.28) and 0.00 for
+warnings. The study could detect only differences of about 0.6 points. We
+describe when human instructors speak; we do not claim that an assistant
+should wait.
 
 ## 1. Introduction
 
