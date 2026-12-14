@@ -12,6 +12,7 @@ paper/references.bib.
 
 Usage:  python -m scripts.paper_to_latex            # writes paper/latex/paper.tex and builds paper.pdf
         python -m scripts.paper_to_latex --no-pdf
+        python -m scripts.paper_to_latex --journal ijhcs   # also paper/latex/ijhcs.tex (Elsevier elsarticle)
 """
 
 from __future__ import annotations
@@ -200,9 +201,72 @@ def convert(md: str, cites: dict) -> str:
     return "\n".join(head + body + tail) + "\n"
 
 
+IJHCS = Path("paper/ijhcs")
+KEYWORDS = ["Proactive assistants", "Egocentric video", "Interruption timing", "Hand actions",
+            "Wearable assistants", "Pre-registration"]
+ELS_PREAMBLE = r"""\documentclass[preprint,12pt,authoryear]{elsarticle}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{textcomp}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{caption}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\DeclareUnicodeCharacter{2212}{\ensuremath{-}}
+\DeclareUnicodeCharacter{2192}{\ensuremath{\rightarrow}}
+\DeclareUnicodeCharacter{2190}{\ensuremath{\leftarrow}}
+\DeclareUnicodeCharacter{00B2}{\textsuperscript{2}}
+\captionsetup{font=small,labelfont=bf}
+\journal{International Journal of Human-Computer Studies}
+"""
+
+
+def journal_tex(md: str, cites: dict) -> str:
+    """The IJHCS version: elsarticle, front matter with keywords, and the journal's statements."""
+    md = md[:md.index("\n## Statements")] + "\n\n" + (IJHCS / "statements.md").read_text(encoding="utf-8")
+    tex = convert(md, cites)
+    title = re.search(r"\\title\{(.*)\}\n", tex).group(1)
+    body = tex.split("\\maketitle", 1)[1].rsplit("\\bibliographystyle", 1)[0]
+    m = re.search(r"\\begin\{abstract\}(.*?)\\end\{abstract\}", body, re.S)
+    body = body[:m.start()] + body[m.end():]
+    front = [ELS_PREAMBLE, r"\begin{document}", r"\begin{frontmatter}", rf"\title{{{title}}}",
+             r"\author{Harshil Srivastav\corref{cor1}}", r"\ead{thisisharshil@gmail.com}",
+             r"\cortext[cor1]{Corresponding author.}",
+             r"\affiliation{organization={Artificial Intelligence and Machine Learning, School of Engineering \& "
+             r"Technology, Vivekananda Institute of Professional Studies -- Technical Campus},"
+             r" addressline={AU-Block, Outer Ring Road, Pitampura}, city={Delhi}, postcode={110034}, country={India}}",
+             r"\begin{abstract}" + m.group(1) + r"\end{abstract}",
+             r"\begin{keyword}" + " \\sep ".join(KEYWORDS) + r"\end{keyword}", r"\end{frontmatter}"]
+    return "\n".join(front) + body + "\\bibliographystyle{elsarticle-harv}\n\\bibliography{references}\n\\end{document}\n"
+
+
+def check_ijhcs(md: str) -> None:
+    """Print the IJHCS limits that the files must meet."""
+    ab = md[md.index("## Abstract"):md.index("## 1. ")]
+    n = len(re.findall(r"\S+", ab)) - 2
+    print(f"abstract: {n} words (limit 250)" + ("  WARNING" if n > 250 else ""))
+    hl = [ln[2:].strip() for ln in (IJHCS / "highlights.md").read_text(encoding="utf-8").splitlines() if ln.startswith("- ")]
+    bad = [h for h in hl if len(h) > 85]
+    print(f"highlights: {len(hl)} (3 to 5), longest {max(map(len, hl))} characters (limit 85)"
+          + ("  WARNING" if bad or not 3 <= len(hl) <= 5 else ""))
+    print(f"keywords: {len(KEYWORDS)} (limit 7)")
+
+
+def build(name: str) -> None:
+    r = subprocess.run(["latexmk", "-pdf", "-interaction=nonstopmode", "-halt-on-error", f"{name}.tex"],
+                       cwd=OUT, capture_output=True, text=True, errors="replace")
+    print(r.stdout[-1500:] if r.returncode else f"built {OUT / (name + '.pdf')}")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--no-pdf", action="store_true")
+    ap.add_argument("--journal", choices=["ijhcs"], help="also write the journal version")
     a = ap.parse_args()
     cites_path = Path("paper/cites.json")
     cites = json.loads(cites_path.read_text(encoding="utf-8")) if cites_path.exists() else {}
@@ -221,9 +285,13 @@ def main() -> None:
     (OUT / "paper.tex").write_text(tex, encoding="utf-8")
     print(f"wrote {OUT / 'paper.tex'} ({len(cites)} citation patterns)")
     if not a.no_pdf:
-        r = subprocess.run(["latexmk", "-pdf", "-interaction=nonstopmode", "-halt-on-error", "paper.tex"],
-                           cwd=OUT, capture_output=True, text=True, errors="replace")
-        print(r.stdout[-1500:] if r.returncode else f"built {OUT / 'paper.pdf'}")
+        build("paper")
+    if a.journal == "ijhcs":
+        check_ijhcs(md)
+        (OUT / "ijhcs.tex").write_text(journal_tex(md, cites), encoding="utf-8")
+        print(f"wrote {OUT / 'ijhcs.tex'}")
+        if not a.no_pdf:
+            build("ijhcs")
 
 
 if __name__ == "__main__":
