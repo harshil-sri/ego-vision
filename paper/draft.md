@@ -1,6 +1,6 @@
 # Instructors stay quiet during screw and insert actions, but observers did not prefer an assistant that waits
 
-Draft 2, 2026-12-09. Author: Harshil. Status: second draft for the
+Draft 2, 2026-12-09. Author: Harshil Srivastav. Status: second draft for the
 preprint. Section 6 uses the two-person human labels; at this version 7
 of the 12 label batches have two labellers, and the last 5 are being
 labelled. Every number comes from a script in `scripts/`; the report file
@@ -725,7 +725,8 @@ authors.
 `study/label/ANALYSIS_PLAN.md` (labels), each with dated amendments, in
 the public repository.
 
-**Acknowledgements.** We thank the volunteers who labelled the moments
-and the anonymous raters.
+**Acknowledgements.** We thank Aditya Aarsh, Daksh Goel, Harshit Gupta,
+Mrigank Rana, Naman Goel, Sagar Sukhija and Yuv Jindal, who labelled the
+moments, and the anonymous raters.
 
 **Funding and competing interests.** None.

@@ -190,7 +190,11 @@ def convert(md: str, cites: dict) -> str:
     if in_abstract:
         body.append(r"\end{abstract}")
     head = [PREAMBLE, r"\title{" + inline(title, cites) + "}",
-            r"\author{Harshil\thanks{Vivekananda Institute of Professional Studies -- Technical Campus, Delhi, India.}}",
+            r"\author{Harshil Srivastav\\[2pt]"
+            r"\small Artificial Intelligence and Machine Learning, School of Engineering \& Technology,\\"
+            r"\small Vivekananda Institute of Professional Studies -- Technical Campus,\\"
+            r"\small AU-Block, Outer Ring Road, Pitampura, Delhi 110034, India\\"
+            r"\small \texttt{thisisharshil@gmail.com}}",
             r"\date{" + "December 2026" + "}", r"\begin{document}", r"\maketitle"]
     tail = [r"\bibliographystyle{plainnat}", r"\bibliography{references}", r"\end{document}"]
     return "\n".join(head + body + tail) + "\n"
