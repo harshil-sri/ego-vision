@@ -12,7 +12,8 @@ International Journal of Human-Computer Studies
 Dear Editors,
 
 I submit the manuscript "Instructors stay quiet during screw and insert
-actions, but observers did not prefer an assistant that waits" for
+actions, but observers showed no clear preference for an assistant that
+waits" for
 consideration as a research article in the International Journal of
 Human-Computer Studies.
 
@@ -23,8 +24,8 @@ and answers in four parts:
 
 1. In HoloAssist (166 hours of assembly and device tasks), human
    instructors rarely start routine speech while the performer screws,
-   unscrews or inserts a part (0.34 times chance), but they do not delay a
-   correction when a mistake is in progress.
+   unscrews or inserts a part (0.34 times chance), but they do not clearly
+   delay a correction when a mistake is in progress.
 2. A classifier on frozen video features reads this hand state well
    enough to improve the prediction of when instructors speak, which shows
    that a system could use the signal. It does not transfer to two other
@@ -32,7 +33,7 @@ and answers in four parts:
 3. In two further datasets, pairs of volunteers labelled moments blind.
    Furniture assembly points the same way; cooking shows no clear effect.
 4. A pre-registered rating study tested the rule that follows ("hold a
-   routine message until the hands are free"). Observers did not prefer it.
+   routine message until the hands are free"). Observers showed no clear preference for it.
    We report this null result in full, with its low power and an early
    stop recorded as a deviation.
 

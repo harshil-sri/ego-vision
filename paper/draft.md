@@ -1,4 +1,4 @@
-# Instructors stay quiet during screw and insert actions, but observers did not prefer an assistant that waits
+# Instructors stay quiet during screw and insert actions, but observers showed no clear preference for an assistant that waits
 
 Draft 2, 2026-12-09. Author: Harshil Srivastav. Status: second draft for the
 preprint. Section 6 uses the two-person human labels; at this version 7
@@ -9,27 +9,27 @@ is named next to each result.
 ## Abstract
 
 An assistant that watches a task through a head-worn camera must decide
-when to speak. Current systems use the state of the task. We ask whether
-the moment also depends on what the hands are doing. In HoloAssist (166
-hours, every hand action labelled), routine instructor speech starts
+when to speak. Beyond the state of the task, does the moment depend on
+what the hands are doing? In HoloAssist (166
+hours of labelled hand actions), routine instructor speech starts
 during screw, unscrew and insert actions at 0.34 times chance, and the
 performer's own questions at 0.40 times chance. The effect belongs to
-these three actions, not to precise or long actions in general. A
-correction of a mistake in progress is not delayed (odds ratio 0.99, 95%
-interval 0.84 to 1.20). A classifier on frozen video features reads
-the hand state well enough to improve the prediction of speech onsets
-(average precision 0.119 to 0.161), but it does not transfer to other
-datasets. The published assistant ProAssist avoids these actions less
-strongly than the instructors (0.61 against 0.49 times chance). In two
-other datasets, pairs of volunteers labelled moments blind (Cohen's kappa
-about 0.5). Experts in furniture assembly point the same way (0.54 times
-chance, interval 0.23 to 1.17); cooking shows no clear effect. In a
-pre-registered rating study with 16 raters (target 40), observers did not
-prefer a message held until the hands were free: -0.11 points on a
-5-point scale for routine messages (interval -0.54 to +0.28) and 0.00 for
-warnings. The study could detect only differences of about 0.6 points. We
-describe when human instructors speak; we do not claim that an assistant
-should wait.
+these three actions, not to long actions or to the other verbs. A
+correction of a mistake in progress is not clearly delayed (odds ratio
+0.99, 95% interval 0.84 to 1.20). A classifier on frozen video features
+reads the hand state well enough to improve speech-onset
+prediction (average precision 0.119 to 0.161), but it does not transfer to
+other datasets. The published assistant ProAssist avoids these actions
+less than instructors on one split (0.60 against 0.29 times
+chance), and not clearly on the other. In two other datasets, labelled
+blind by pairs of volunteers (Cohen's kappa about 0.5), speech in
+furniture assembly points the same way (0.54 times chance, interval 0.23
+to 1.17) and cooking shows no clear effect. In a pre-registered rating
+study with 16 raters (target 40), observers showed no clear preference
+for a message held until the hands were free: -0.11 points out of 5 for
+routine messages (interval -0.54 to +0.28) and 0.00 for warnings. The
+study could detect only differences of about 0.6 points. We describe
+human timing and do not claim that an assistant should wait.
 
 ## 1. Introduction
 
@@ -64,8 +64,9 @@ The answers are: yes for a narrow set of actions (screw, unscrew,
 insert) on HoloAssist, with weaker or no evidence on two other datasets;
 yes on the dataset where the model was trained, and no outside it; and
 no evidence for the rule, in a study that could only detect large
-differences. We give the three answers the same weight. The third answer
-was fixed in a pre-registration before any rating was read.
+differences. We give the three answers the same weight. The pilot was pre-registered before any rating was read. The second
+round was pre-registered after the pilot, with the hypotheses changed in
+light of its result.
 
 **Contributions.**
 
@@ -119,18 +120,18 @@ In one of its tasks the wearers marked afterwards the segments in which
 they would not want a proactive suggestion, and a model must judge each
 segment as interruptible or not. The labels are per segment and come
 from the wearer; ours are per moment and come from an instructor's
-behaviour. Kolbeinsson et al. (2017) sent notifications during a
-simulated assembly task at one of two kinds of breakpoint. Participants
-missed more notifications at fine breakpoints (between small steps)
-than at coarse ones (between larger task units); the authors explain
-this by an overlap of the current action with the anticipation of the
-next one. Edwards et al. (2021, arXiv 2106.02077)
+behaviour. In a simulated assembly task, Kolbeinsson et al. (2017) sent
+notifications at two kinds of breakpoint. People missed more of the ones
+sent between small steps than between larger task units. The authors
+link this to the current action still being active while the next one
+is already expected. Edwards et al. (2021, arXiv 2106.02077)
 find that people interrupt a busy person (a Tetris player) sooner when
 the matter is urgent, and several of them say they waited for a subtask
 boundary. When2Talk (2609.12503) delays or withholds the speech of an
 in-car agent by event priority and passenger activity; in a study with
-41 passengers the delay lowered perceived interruption but also lowered
-rated usefulness. A cost of waiting is therefore already reported, in a
+41 passengers, a delayed message lowered perceived interruption without a
+clear loss of rated usefulness, while silence lowered usefulness. A cost
+of withholding is therefore already reported, in a
 different setting.
 
 **What is different here.** We do not propose a new signal. We measure,
@@ -153,9 +154,13 @@ hours inside task windows) and 1,493 with video. The labels give every
 fine-grained action with a verb, and every utterance with a type. We call
 an instructor utterance *routine* when it is a next-step instruction, a
 follow-up or a confirmation, and a *correction* when it answers a
-mistake. We group the 20 verbs into four hand states: *idle* (no
+mistake. The 20 most common verbs, one class for all other verbs, and idle give
+22 fine states. We group them into four hand states: *idle* (no
 action, 21% of task time), *fine* (screw, unscrew, insert; 30%), *hold, place or inspect* (12%) and *other action*
-(37%). Section 4.3 shows that the grouping follows the data.
+(37%). This grouping was not fixed before the analysis, so the ratio for fine
+actions is not a test on new data. Section 4.3 shows that the three
+actions are the most avoided of the 22 states and that the effect holds
+across sessions and task types.
 
 **Ego-EXTRA and WTaG** have transcripts with times and no action labels.
 For both we labelled moments by eye (section 6.1).
@@ -167,8 +172,8 @@ For both we labelled moments by eye (section 6.1).
 For each video we count the speech onsets that fall inside each hand
 state. The chance level comes from a circular shift: all onsets of a
 video are moved by one random offset, which keeps the gaps between
-utterances and breaks the link to the hands. We repeat this 1,000 to
-2,000 times. A ratio is the observed count over the mean shifted count.
+utterances and breaks the link to the hands. We repeat this 300 to 2,000 times, depending on the analysis; each
+report gives the number. A ratio is the observed count over the mean shifted count.
 
 ### 4.2 Result: routine speech avoids fine-motor actions
 
@@ -206,8 +211,10 @@ come from all videos.*
   action is shorter than 2 s, and 0.38, 0.35 and 0.28 for longer ones.
   Inside actions of all other verbs the ratios are 0.91, 1.02, 0.89 and
   0.76 (`reports/holoassist_action_length.md`).
-- The effect is tied to the moment: 0.40 at the onset, 0.56 one second
-  before, 0.72 two seconds before, 0.86 four seconds before.
+- The effect is tied to the moment. On the 1,493 videos that also have
+  video, the ratio is 0.40 at the onset, 0.56 one second before, 0.72 two
+  seconds before and 0.86 four seconds before
+  (`reports/holoassist_robustness.md`).
 - It is general inside the dataset: 95% of 240 recording sessions and 18
   of the 19 task types with fine-motor work are below 1.
 
@@ -223,12 +230,14 @@ screw goes in. We test this in two situations where the need is known
 **A next-step instruction is pending** (3,928 episodes from a step
 boundary to the instruction). A discrete-time model of the onset, at
 equal time since the boundary, gives odds of 0.17 (0.13 to 0.23) for the
-instruction to start during a fine-motor action, against idle hands.
+instruction to start during a fine-motor action, against idle hands. We
+follow only steps that did get an instruction, so need is judged after
+the fact. This can bias the odds, and we cannot say by how much.
 
 **A mistake is in progress and will be corrected** (3,256 mistakes). The
 term for "the wrong action is a fine-motor action and still continues"
-has an odds ratio of 0.99 (0.84 to 1.20). The correction is not delayed
-by the fine-motor action.
+has an odds ratio of 0.99 (0.84 to 1.20). The correction is not clearly delayed by the fine-motor action; the
+interval cannot exclude a small delay.
 
 So at fixed need the pattern has the shape that an interruption-cost
 account predicts: the routine message waits, the urgent one does not.
@@ -292,9 +301,9 @@ their length (`reports/holoassist_speech_cost.md`).
   wrong action gives 1.16 (0.96 to 1.37) for fine over other.
 
 So in these recordings speech during fine-motor work goes with a pause
-of the hands, and we find no clear sign of a cost beyond that. This
-matches the rating study of section 7, where observers did not reward a
-held message. The data cannot show what would have happened without the
+of the hands. Our tests for a further cost are wide and cannot exclude a
+small one, and the rating study of section 7 is too small to settle
+this. The data cannot show what would have happened without the
 speech.
 
 ![Figure 2](figures/fig2_hold_and_cost.png)
@@ -313,15 +322,17 @@ videos.*
 A frozen VideoMAE-B encoder (trained on Something-Something v2) gives one
 vector for the last 2 s at each second. A small network predicts the hand
 state (22 classes). An onset model (gradient-boosted trees) predicts
-"routine instructor speech starts in the next second" from task features
-(the task type, the position in the task, the time since the last
-utterance, and similar), with or without the hand state. All splits are by recording
-session, 5 folds, and the hand-state predictions are cross-fitted.
+"routine instructor speech starts in the next second" from four task features
+(the time since the last instructor utterance, the time since the last
+step boundary, the time since the task started and the relative position
+in the task), with or without the hand state. The hand-state network is a
+small multilayer perceptron (one hidden layer of 256 units, dropout 0.3). All splits are by recording session, 5 folds. The hand-state predictions
+used in each test fold come from networks that never saw that fold.
 
 ### 5.2 Results on HoloAssist
 
 - Hand state, 22 classes: accuracy 0.386 (the most common state: 0.207).
-  Recall is best for screw (0.61), unscrew (0.52) and insert (0.46).
+  Recall is highest for screw (0.61) and unscrew (0.52); insert is 0.46.
 - Onset prediction, average precision (base rate 0.043;
   `reports/holoassist_from_video.md`):
 
@@ -347,8 +358,9 @@ session, 5 folds, and the hand-state predictions are cross-fitted.
 
 Applied unchanged to Ego-EXTRA and WTaG, the HoloAssist model gives no
 avoidance for the instructor: 1.11 times chance for unasked expert speech
-on Ego-EXTRA and 0.91 for routine instructions on WTaG. Section 6 shows
-that for Ego-EXTRA this null result came from the model. On kitchen video
+on Ego-EXTRA and 0.91 for routine instructions on WTaG. In section 6 the human
+labels point toward avoidance in furniture assembly, so the null result
+on Ego-EXTRA may come from the model, but those intervals are wide. On kitchen video
 only 16% of the moments that the model calls fine are screw or insert
 actions (`reports/wtag_label_check.md`).
 
@@ -374,12 +386,12 @@ interval is a bootstrap over videos (`reports/proassist_baseline.md`).
 
 - ProAssist already speaks less during fine-motor actions. Its training
   dialogue does too, because the generated turns are placed at action
-  ends. The avoidance therefore comes with the training data; it is not
-  something ProAssist lacks.
-- It avoids them less than the real instructors of the same videos. The
-  difference is +0.12 (interval -0.01 to +0.25) on the test split and
-  +0.32 (+0.21 to +0.42) on the validation split, where the instructors
-  are at 0.29.
+  ends. The avoidance probably comes from the training data; we did not
+  test this.
+- It avoids them less than the real instructors of the same videos, but
+  on the test split this is not certain: the difference is +0.12
+  (interval -0.01 to +0.25). On the validation split it is clear: +0.32
+  (+0.21 to +0.42), where the instructors are at 0.29.
 - The clearest difference is idle time. Instructors start routine speech
   1.47 times as often as chance while the hands are idle (1.70 on
   validation); ProAssist does so 0.68 times (0.67). ProAssist speaks most
@@ -400,7 +412,7 @@ on. Bars: 95% intervals over videos.*
 ### 6.1 Protocol
 
 Ego-EXTRA and WTaG have no hand-action labels, so we labelled samples.
-The sample is the same as in our first draft: 420 Ego-EXTRA moments and
+The sample has 420 Ego-EXTRA moments and
 417 WTaG moments, each a speech onset or a random second of the same
 recordings. For each moment a page shows four frames, 0.5 s apart, from
 the 2 s that end at the moment. Three labels: **S** (screw, unscrew or
@@ -448,15 +460,14 @@ two people.*
 Two people agree moderately. The AI labeller agrees with each person
 about as well as the two people agree with each other. So the main limit
 is the label itself: from four still frames, holding or aligning a part
-and inserting it often look the same. This replaces our earlier check
-with a single human (kappa 0.36), which could not tell whether the
+and inserting it often look the same. An earlier check
+with a single human labeller (kappa 0.36) could not tell whether the
 labeller or the label was the problem.
 
 ### 6.3 Furniture assembly (Ego-EXTRA)
 
 The bike workshop scenario has too few screw or insert moments at random
-seconds for a ratio, so we report furniture assembly, as in our first
-draft. Label S, observed over chance:
+seconds for a ratio, so we report furniture assembly. Label S, observed over chance:
 
 | Labels | Expert, unasked turn | Trainee turn | Both |
 |---|---|---|---|
@@ -492,12 +503,14 @@ labels showed is not confirmed: one labeller gives almost no effect
 
 ### 6.5 Reading
 
-The instructor effect is clear where screw and insert actions are common
-and labelled in the data (HoloAssist). In furniture assembly the human
+The instructor effect is clear in HoloAssist, where screw and insert
+actions are common and labelled. The datasets also differ in who speaks
+(in the room or remote) and in how the labels were made, and we cannot
+say which of these explains the difference. In furniture assembly the human
 labels point the same way, with less certainty. In cooking, where such
-actions are rare, there is no clear effect for either speaker. Our first
-draft, with AI labels only, reported a user effect in cooking that the
-human labels do not confirm. This is one reason we replaced them.
+actions are rare, there is no clear effect for either speaker. Labels made
+by one AI labeller showed a user effect in cooking that the human labels
+do not confirm.
 
 ![Figure 4](figures/fig4_across_datasets.png)
 
@@ -628,8 +641,19 @@ wrong action, so nobody knows whether the performer would have fixed it.
   (4.4) reduces this problem and does not remove it.
 - **Labels outside HoloAssist.** Two people agree moderately (kappa
   about 0.5) on four still frames (section 6.2). At this version 5 of the
-  12 label batches have one human labeller, so the intervals of section 6
-  are wider than they will be.
+  12 label batches have fewer than two human labellers (one WTaG batch
+  has none), so the intervals of section 6 are wider than they will be.
+- **Labellers are not independent of the author.** They are friends of
+  the author. They labelled blind, but we cannot rule out that they
+  guessed what we expected.
+- **The three actions were chosen after the data were seen** (section 3),
+  so the HoloAssist ratio of 0.34 is likely biased toward avoidance.
+- **Annotation error.** Speech times and action edges come from human
+  annotation. An error of about a second could move an onset into the
+  next action.
+- **Scope.** The clear result is from one dataset of lab tasks with
+  instructors in the room. It may not hold for other tasks, for remote
+  experts or for a software assistant.
 - **The furniture result is uncertain.** The human labels point the
   same way as HoloAssist, but with the agreed labels the interval of the
   pooled ratio includes 1.
@@ -654,13 +678,11 @@ wrong action, so nobody knows whether the performer would have fixed it.
 
 Human instructors on HoloAssist start routine speech during screw,
 unscrew and insert actions about one third as often as chance would
-give, and they do not hold back a correction. When they do speak during
+give, and they do not clearly hold back a correction. When they do speak during
 such an action, the hands stop, but we find no clear sign of more
 mistakes. With human labels, furniture assembly points the same way with
 less certainty, and cooking shows no clear effect. A video model reads
-the hand state well enough to improve onset prediction on HoloAssist. In
-a pre-registered study, observers did not rate an assistant better when
-it held a routine message until the hands were free, and the penalty for
+the hand state well enough to improve onset prediction on HoloAssist. In a pre-registered study, observers did not clearly rate an assistant better when it held a routine message until the hands were free, and the penalty for
 a held warning seen in the pilot was not seen again. That study could
 only find large differences. The description of instructor behaviour
 stands. Whether an assistant should follow it is not shown by our data.

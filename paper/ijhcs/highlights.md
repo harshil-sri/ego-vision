@@ -1,5 +1,5 @@
 - Instructors rarely start routine speech while hands screw or insert parts
-- The pause is tied to three actions, not to precise or long work in general
-- Corrections of a mistake in progress are not delayed by the hand action
+- The pause is tied to three actions, not to action length or other verbs
+- Corrections of a mistake in progress are not clearly delayed by the action
 - A model on frozen video features reads hand state and predicts speech onsets
-- In a pre-registered study, observers did not prefer an assistant that waits
+- In a pre-registered study, observers showed no clear preference for waiting
