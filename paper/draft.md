@@ -154,13 +154,12 @@ hours inside task windows) and 1,493 with video. The labels give every
 fine-grained action with a verb, and every utterance with a type. We call
 an instructor utterance *routine* when it is a next-step instruction, a
 follow-up or a confirmation, and a *correction* when it answers a
-mistake. The 20 most common verbs, one class for all other verbs, and idle give
-22 fine states. We group them into four hand states: *idle* (no
+mistake. The 20 most common verbs, one class for all other verbs, and idle give 22 detailed states. We group them into four hand states: *idle* (no
 action, 21% of task time), *fine* (screw, unscrew, insert; 30%), *hold, place or inspect* (12%) and *other action*
-(37%). This grouping was not fixed before the analysis, so the ratio for fine
-actions is not a test on new data. Section 4.3 shows that the three
-actions are the most avoided of the 22 states and that the effect holds
-across sessions and task types.
+(37%). The fine group was defined on the same HoloAssist data that the ratios
+come from, and there is no held-out test of it. Section 4.3 shows that the
+three actions are the most avoided of the 22 states and that the effect
+holds across sessions and task types.
 
 **Ego-EXTRA and WTaG** have transcripts with times and no action labels.
 For both we labelled moments by eye (section 6.1).
@@ -646,8 +645,9 @@ wrong action, so nobody knows whether the performer would have fixed it.
 - **Labellers are not independent of the author.** They are friends of
   the author. They labelled blind, but we cannot rule out that they
   guessed what we expected.
-- **The three actions were chosen after the data were seen** (section 3),
-  so the HoloAssist ratio of 0.34 is likely biased toward avoidance.
+- **No held-out test of the action group.** The fine group was defined
+  on the same HoloAssist data that the ratio of 0.34 comes from
+  (section 3).
 - **Annotation error.** Speech times and action edges come from human
   annotation. An error of about a second could move an onset into the
   next action.
@@ -693,9 +693,10 @@ stands. Whether an assistant should follow it is not shown by our data.
 volunteers, done without payment. In the second round of the rating
 study, the first page explained the task, asked raters to confirm that
 they were 18 or older and asked for consent. The pilot had no such
-screen: its 14 raters took part after an invitation from the author. In
-both rounds no name, email or phone number was asked, and answers were
-stored under a random id. Labellers were friends of the
+screen: its 14 raters took part after an invitation from the author. In both rounds no name, email or phone number was asked, and answers
+were stored under a random id. Besides the ratings, the page recorded the
+start time, the time spent on each rating, the number of plays of each
+clip, the browser type and the window width. Labellers were friends of the
 author who agreed to take part; they gave a name only if they wanted to
 be thanked, and names are not part of the released data. The studies
 were not reviewed by an ethics committee. The videos come from public

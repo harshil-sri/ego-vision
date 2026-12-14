@@ -9,8 +9,9 @@ number was asked, and answers were stored under a random id. Labellers were
 friends of the author who agreed to take part; they gave a name only if
 they wanted to be thanked, and names are not part of the released data. The
 studies were not reviewed by an ethics committee. Participation was
-voluntary, and raters could leave the page at any time. Besides the
-answers, the page recorded only the browser type and the window width. The videos come from public research datasets used
+voluntary, and raters could leave the page at any time. Besides the ratings, the page recorded the start time, the time spent on
+each rating, the number of plays of each clip, the browser type and the
+window width. The videos come from public research datasets used
 under their licences, and we release no video frame.
 
 ## CRediT authorship contribution statement
