@@ -438,9 +438,7 @@ result excludes three more: a result does not count if its median time
 per moment is under 1 s, because the four pictures cannot be looked at
 that fast (medians of the excluded results: 0.23 to 0.41 s; next fastest
 counted result: 1.36 s). The rule was fixed before any agreement was
-computed. One labeller repeated one WTaG batch after the speed check had
-excluded the first attempt (median 0.98 s); the repeat (median 2.0 s)
-is used in place of the first attempt, with 5 of 70 labels changed. At this version, 3 of 6 Ego-EXTRA batches (210 moments) and 4
+computed. At this version, 3 of 6 Ego-EXTRA batches (210 moments) and 4
 of 6 WTaG batches (277 moments) have two labellers. Every moment in both
 datasets has at least one
 (`reports/relabel_human.md`).

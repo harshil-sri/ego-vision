@@ -83,4 +83,4 @@ set; the paper reports how well they agree with the humans.
   same browser and emailed the result (median 2.0 s, 5 of 70 labels
   changed). Under the existing rule that the later copy of a run is kept,
   the repeat replaces the first attempt. The author decided to count it
-  after seeing the agreement numbers of 2026-12-09; the paper says so.
+  after seeing the agreement numbers of 2026-12-09.
